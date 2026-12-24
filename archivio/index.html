@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="it" data-radice="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tutto l’archivio - Il Custode: Archivio Storico</title>
+<meta name="description" content="Tutti i pezzi del Custode in una pagina sola: oggetti, orologi, film, libri e ricerche, divisi per categoria e con la ricerca.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../img/favicon.png" sizes="96x96">
+<link rel="apple-touch-icon" href="../img/icona-telefono.png">
+<link rel="canonical" href="https://archivioilcustode.it/archivio/index.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Il Custode: Archivio Storico">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Tutto l’archivio - Il Custode: Archivio Storico">
+<meta property="og:description" content="Tutti i pezzi del Custode in una pagina sola: oggetti, orologi, film, libri e ricerche, divisi per categoria e con la ricerca.">
+<meta property="og:url" content="https://archivioilcustode.it/archivio/index.html">
+<meta property="og:image" content="https://archivioilcustode.it/img/anteprima-social.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="../font/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../codice/stile.css">
+<script src="../dati/pagamenti.js"></script>
+<script src="../dati/statistiche.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://archivioilcustode.it/archivio/index.html", "url": "https://archivioilcustode.it/archivio/index.html", "name": "Tutto l’archivio - Il Custode: Archivio Storico", "description": "Tutti i pezzi del Custode in una pagina sola: oggetti, orologi, film, libri e ricerche, divisi per categoria e con la ricerca.", "inLanguage": "it", "isPartOf": {"@id": "https://archivioilcustode.it/#sito"}, "publisher": {"@type": "Organization", "@id": "https://archivioilcustode.it/#custode", "name": "Il Custode: Archivio Storico", "url": "https://archivioilcustode.it/", "logo": "https://archivioilcustode.it/img/icona-telefono.png", "founder": {"@type": "Person", "name": "Luca Ramacciato"}, "sameAs": ["https://www.youtube.com/channel/UCMpA98BhaHtCu_9YtJSLWdA/"]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Il Custode", "item": "https://archivioilcustode.it/"}, {"@type": "ListItem", "position": 2, "name": "Tutto l’archivio", "item": "https://archivioilcustode.it/archivio/index.html"}]}]}</script>
+</head>
+<body>
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+
+<header class="testata">
+  <a href="../archivio/index.html">Archivio</a>
+  <a class="marchio" href="../index.html"><img src="../img/logo.png" alt="" width="26" height="26">Il Custode</a>
+  <div class="destra">
+    <a href="https://www.youtube.com/channel/UCMpA98BhaHtCu_9YtJSLWdA/" target="_blank" rel="noopener">YouTube</a>
+    <a class="borsa" href="../negozio/index.html#carrello" hidden></a>
+    <button id="apri" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<nav class="menu" id="menu" aria-label="Menu principale" hidden>
+  <a href="../archivio/index.html">Archivio</a>
+  <a href="../negozio/index.html">Negozio</a>
+  <a href="../info/come-lavoriamo.html">Come lavoriamo</a>
+  <a href="../info/chi-siamo.html">Chi siamo</a>
+  <a href="../index.html#carte">Avete carte vecchie?</a>
+  <a href="https://www.youtube.com/channel/UCMpA98BhaHtCu_9YtJSLWdA/" target="_blank" rel="noopener">Canale YouTube</a>
+  <div>
+    <a href="../archivio/libri.html">Libri</a>
+    <a href="../archivio/film.html">Film</a>
+    <a href="../archivio/musica.html">Musica</a>
+    <a href="../archivio/documenti.html">Documenti</a>
+    <a href="../archivio/monete-francobolli.html">Monete e francobolli</a>
+    <a href="../archivio/oggetti.html">Oggetti storici</a>
+    <a href="../archivio/orologi-gioielli.html">Orologi e gioielli</a>
+    <a href="../archivio/tesi-ricerche.html">Tesi e ricerche</a>
+  </div>
+</nav>
+
+<p class="torna"><a href="../index.html">Torna alla pagina precedente</a></p>
+<main id="contenuto" class="tutto">
+<section class="tutto-testa">
+  <h1>Tutto l’archivio</h1>
+  <div>
+    <div class="cerca-tutto">
+      <input type="search" id="cerca-tutto" placeholder="Cercate un oggetto, un luogo, un anno" aria-label="Cerca in tutto l’archivio" autocomplete="off" enterkeyhint="search">
+      <p class="conta" role="status"></p><button type="button" class="pulisci" hidden>Mostra tutto</button>
+    </div>
+    <div class="tags" role="group" aria-label="Filtra per tag"></div>
+  </div>
+</section>
+<nav class="indice" aria-label="Categorie">
+  <a href="#oggetti" data-vai="oggetti">Oggetti storici<small></small></a>
+  <a href="#orologi-gioielli" data-vai="orologi-gioielli">Orologi e gioielli<small></small></a>
+  <a href="#film" data-vai="film">Film<small></small></a>
+  <a href="#libri" data-vai="libri">Libri<small></small></a>
+  <a href="#tesi-ricerche" data-vai="tesi-ricerche">Tesi e ricerche<small></small></a>
+  <a href="#documenti" data-vai="documenti">Documenti<small></small></a>
+  <a href="#monete-francobolli" data-vai="monete-francobolli">Monete e francobolli<small></small></a>
+</nav>
+<section class="parete" id="oggetti" data-categoria="oggetti" style="--c:var(--paglierino)" aria-labelledby="t-oggetti">
+  <header><h2 id="t-oggetti">Oggetti storici</h2><p class="quanti"></p><a href="oggetti.html">Apri la categoria</a></header>
+  <ul class="pezzi"></ul>
+  <noscript><p><a href="oggetti.html">Guardate i titoli nella pagina Oggetti storici</a></p></noscript>
+</section>
+<section class="parete" id="orologi-gioielli" data-categoria="orologi-gioielli" style="--c:var(--cielo)" aria-labelledby="t-orologi-gioielli">
+  <header><h2 id="t-orologi-gioielli">Orologi e gioielli</h2><p class="quanti"></p><a href="orologi-gioielli.html">Apri la categoria</a></header>
+  <ul class="pezzi"></ul>
+  <noscript><p><a href="orologi-gioielli.html">Guardate i titoli nella pagina Orologi e gioielli</a></p></noscript>
+</section>
+<section class="parete" id="film" data-categoria="film" style="--c:var(--arancio)" aria-labelledby="t-film">
+  <header><h2 id="t-film">Film</h2><p class="quanti"></p><a href="film.html">Apri la categoria</a></header>
+  <ul class="pezzi"></ul>
+  <noscript><p><a href="film.html">Guardate i titoli nella pagina Film</a></p></noscript>
+</section>
+<section class="parete" id="libri" data-categoria="libri" style="--c:var(--zucchero)" aria-labelledby="t-libri">
+  <header><h2 id="t-libri">Libri</h2><p class="quanti"></p><a href="libri.html">Apri la categoria</a></header>
+  <ul class="pezzi"></ul>
+  <noscript><p><a href="libri.html">Guardate i titoli nella pagina Libri</a></p></noscript>
+</section>
+<section class="parete" id="tesi-ricerche" data-categoria="tesi-ricerche" style="--c:var(--lilla)" aria-labelledby="t-tesi-ricerche">
+  <header><h2 id="t-tesi-ricerche">Tesi e ricerche</h2><p class="quanti"></p><a href="tesi-ricerche.html">Apri la categoria</a></header>
+  <ul class="pezzi"></ul>
+  <noscript><p><a href="tesi-ricerche.html">Guardate i titoli nella pagina Tesi e ricerche</a></p></noscript>
+</section>
+<section class="parete vuota" id="musica" data-categoria="musica" style="--c:var(--rosa)" aria-labelledby="t-musica">
+  <header><h2 id="t-musica">Musica</h2></header>
+  <p class="attesa">Le prime schede sono in preparazione.</p>
+</section>
+<section class="parete" id="documenti" data-categoria="documenti" style="--c:var(--manila)" aria-labelledby="t-documenti">
+  <header><h2 id="t-documenti">Documenti</h2><p class="quanti"></p><a href="documenti.html">Apri la categoria</a></header>
+  <ul class="pezzi"></ul>
+  <noscript><p><a href="documenti.html">Guardate i titoli nella pagina Documenti</a></p></noscript>
+</section>
+<section class="parete" id="monete-francobolli" data-categoria="monete-francobolli" style="--c:var(--acqua)" aria-labelledby="t-monete-francobolli">
+  <header><h2 id="t-monete-francobolli">Monete e francobolli</h2><p class="quanti"></p><a href="monete-francobolli.html">Apri la categoria</a></header>
+  <ul class="pezzi"></ul>
+  <noscript><p><a href="monete-francobolli.html">Guardate i titoli nella pagina Monete e francobolli</a></p></noscript>
+</section>
+<p class="niente" hidden>Nessun risultato. Provate con un’altra parola.</p>
+</main>
+
+<footer>
+  <p class="grande">Il Custode</p>
+  <div>
+    <p>Archivio Storico<br>archivioilcustode.it</p>
+    <p><a href="https://www.youtube.com/channel/UCMpA98BhaHtCu_9YtJSLWdA/" target="_blank" rel="noopener">Canale YouTube</a><br><a href="../info/come-lavoriamo.html">Come lavoriamo</a><br><a href="../info/chi-siamo.html">Chi siamo</a><br><span class="solo-aperto"><a href="../negozio/condizioni-di-vendita.html">Condizioni di vendita</a><br></span><a href="../info/privacy.html">Privacy e cookie</a><span class="solo-statistiche"><br><button type="button" class="link preferenze-cookie">Preferenze cookie</button></span></p>
+    <p>Vicenza<br>P.IVA 04400570240</p>
+  </div>
+  <p class="nota">Trascrizioni ed edizioni moderne sono realizzate con l’aiuto dell’intelligenza artificiale, poi revisionate e approvate. Le immagini illustrative sono create con intelligenza artificiale. <a href="../info/come-lavoriamo.html#ia">Come la usiamo</a></p>
+  <p class="firma"><span>Sito prodotto e mantenuto da</span><a href="https://studiodigitalitalia.it" target="_blank" rel="noopener"><img src="../img/logo-studio-dgtl.svg" alt="studio dgtl" width="79" height="20" loading="lazy"></a></p>
+</footer>
+<script src="../dati/prodotti.js"></script>
+<script src="../codice/negozio.js"></script>
+<script src="../dati/titoli.js"></script>
+<script src="../codice/scorrevoli.js"></script>
+<script src="../codice/archivio.js"></script>
+<script src="../codice/sito.js"></script>
+<script src="../codice/consenso.js"></script>
+</body>
+</html>

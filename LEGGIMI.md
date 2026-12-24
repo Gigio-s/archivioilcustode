@@ -1,0 +1,67 @@
+# Il Custode - archivioilcustode.it
+
+Versione 10, 25/12/2026. Adattata al "Manuale di creazione siti web" di Studio Digital Italia, v1.2.
+Sito statico HTML + CSS + JS, senza framework. Questa cartella e' il contenuto della repo.
+Questo file non si legge dal sito: netlify.toml lo blocca.
+
+## Dove si cambia cosa
+- dati/titoli.js: titoli dell'archivio. "tag" sono le etichette con il cancelletto, "cerca" le parole in piu' che la ricerca trova. Se si cambia un tag, cambiarlo anche nella scheda (riga "etichette")
+- archivio/index.html: la pagina "Tutto l'archivio". Si riempie da sola da dati/titoli.js (codice in codice/archivio.js). Quando una categoria vuota riceve i primi titoli, la sua sezione va aggiornata copiando quella di un'altra
+- dati/prodotti.js: libri in vendita e prezzi. Il prezzo si scrive solo li'
+- dati/griglia.js: foto della prima pagina
+- dati/pagamenti.js: negozio aperto o chiuso
+- dati/statistiche.js: codici Clarity e Google Analytics. Vuoti = tutto spento, niente avviso cookie
+
+## Frase fissa per l'edizione, in tutte le schede dei libri
+- Traduzioni: "Nuova traduzione italiana dall'originale [lingua], realizzata con l'aiuto dell'intelligenza artificiale. Esce solo dopo essere stata revisionata e approvata."
+- Trascrizioni: "Trascrizione realizzata con l'aiuto dell'intelligenza artificiale, revisionata e approvata prima dell'uscita."
+- Mai scrivere "da una persona" o il nome di Luca
+
+## Negozio: tre collane e tre versioni (25/12/2026)
+- Collane: "Dai nostri originali" (carta che abbiamo noi), "Ritrovati sul web" (scansioni trovate online, per esempio Vicenza 1909), "Classici" (45 libri)
+- Versioni: italiano, originale, inglese moderno. Si scelgono nella pagina del libro: cambiano copertina e file. Il prezzo vale per una versione
+- Prezzi decisi il 24/12: classici 1,99, Vicenza 4,99, Note sul puntamento 3,99. Su Amazon KDP (ebook e cartaceo) costeranno di piu'
+- Tutti "In preparazione". Un libro si vende solo dopo l'ok di Luca: in dati/prodotti.js attivo: true. Tasto e carrello si accendono da soli
+- Due file per versione, PDF ed EPUB. Nomi: codice-del-libro, codice-originale, codice-moderno. Li consegna il worker, che sta fuori da questa cartella (Custode 2027, "fuori dal sito", "pagamenti")
+
+## Decisioni e deroghe al manuale
+- Cartelle in italiano (codice, dati, font, img) invece di assets/: struttura gia' approvata da Luca
+- Statistiche pronte ma spente, finche' Luca non crea i due account e da' i codici
+- Niente link alla piattaforma ODR: l'Unione europea l'ha chiusa il 20/7/2025
+- Contatti: si conservano 12 mesi. E' una proposta, la conferma Luca
+- Nessun modulo sul sito: meno dati raccolti
+
+## Prima di andare online
+- [x] P.IVA, sede (Vicenza), email e WhatsApp: presi da ramacciatovintage.it e l2traslochi.it
+- [ ] Prima di accendere il negozio: indirizzo completo in Condizioni di vendita (serve per la vendita a distanza)
+- [x] Testo di Chi siamo: scritto da Luca il 24/12. Il riquadro della foto e' stato tolto: si rimette quando c'e' una foto vera
+- [ ] Frase del progetto in index.html: scriverla e togliere "hidden". Facoltativa
+- [x] Data in fondo alla Privacy: 24/12/2026
+- [ ] Privacy da consulente, Condizioni di vendita dal commercialista (servono quando apre il negozio)
+- [x] Fatto: noindex, nofollow diventa index, follow in tutte le pagine tranne 404.html e negozio/grazie.html
+- [x] Tolti dalla pagina Film: Louisiana Story, Morocco, The Big Trail. Gli altri film non sono stati controllati
+- [ ] Ok di Luca, poi push
+
+## Dopo che e' online
+- [ ] HTTPS attivo e un solo indirizzo: www rimanda a archivioilcustode.it
+- [ ] securityheaders.com e PageSpeed da telefono
+- [ ] Content-Security-Policy: se la console del browser non segnala nulla, togliere "-Report-Only" in netlify.toml
+- [ ] Search Console e sitemap. Google Business Profile solo se serve: non c'e' una sede aperta al pubblico
+
+## Indirizzi da aggiungere alla Content-Security-Policy
+- Negozio: script-src, connect-src, frame-src https://www.paypal.com; img-src https://www.paypalobjects.com;
+  connect-src e form-action con l'indirizzo del worker
+- Clarity: script-src e connect-src https://*.clarity.ms
+- Analytics: script-src https://www.googletagmanager.com; connect-src https://*.google-analytics.com https://*.analytics.google.com
+Gli elenchi dei fornitori cambiano: controllare in modalita' Report-Only prima di attivare.
+
+## Immagini create con intelligenza artificiale (Higgsfield)
+Tutte quelle in img/foto. Ricavati da quelle o disegnati da noi: img/disegni.
+Vere: img/mercatini (il banco di Luca, codice/banco.js le fa scorrere) e img/copertine (il libro del 1918). Fotogrammi dei film: img/film.
+Sul sito e' scritto in prima pagina, nel negozio, in fondo a ogni pagina e in Come lavoriamo.
+
+## Mappa dei dati personali
+- Visita: Netlify, dati tecnici
+- Contatto diretto: email o WhatsApp, solo quando lo inseriamo
+- Acquisto (negozio spento): PayPal, Cloudflare, Resend
+- Statistiche (spente): Microsoft, Google

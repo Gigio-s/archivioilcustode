@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /negozio/grazie.html
+
+Sitemap: https://archivioilcustode.it/sitemap.xml

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="it" data-radice="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Il Custode: Archivio Storico</title>
+<meta name="description" content="Libri, film, musica e documenti con importanza storica, raccolti, trascritti e messi a disposizione di tutti.">
+<meta name="robots" content="index, follow">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="img/favicon.png" sizes="96x96">
+<link rel="apple-touch-icon" href="img/icona-telefono.png">
+<link rel="canonical" href="https://archivioilcustode.it/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Il Custode: Archivio Storico">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Il Custode: Archivio Storico">
+<meta property="og:description" content="Libri, film, musica e documenti con importanza storica, raccolti, trascritti e messi a disposizione di tutti.">
+<meta property="og:url" content="https://archivioilcustode.it/">
+<meta property="og:image" content="https://archivioilcustode.it/img/anteprima-social.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="font/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="codice/stile.css">
+<script src="dati/pagamenti.js"></script>
+<script src="dati/statistiche.js"></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://archivioilcustode.it/#custode", "name": "Il Custode: Archivio Storico", "url": "https://archivioilcustode.it/", "logo": "https://archivioilcustode.it/img/icona-telefono.png", "founder": {"@type": "Person", "name": "Luca Ramacciato"}, "sameAs": ["https://www.youtube.com/channel/UCMpA98BhaHtCu_9YtJSLWdA/"]}, {"@type": "WebSite", "@id": "https://archivioilcustode.it/#sito", "name": "Il Custode", "url": "https://archivioilcustode.it/", "inLanguage": "it", "publisher": {"@id": "https://archivioilcustode.it/#custode"}}]}</script>
+</head>
+<body>
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+
+<header class="testata">
+  <a href="archivio/index.html">Archivio</a>
+  <a class="marchio" href="index.html"><img src="img/logo.png" alt="" width="26" height="26">Il Custode</a>
+  <div class="destra">
+    <a href="https://www.youtube.com/channel/UCMpA98BhaHtCu_9YtJSLWdA/" target="_blank" rel="noopener">YouTube</a>
+    <a class="borsa" href="negozio/index.html#carrello" hidden></a>
+    <button id="apri" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<nav class="menu" id="menu" aria-label="Menu principale" hidden>
+  <a href="archivio/index.html">Archivio</a>
+  <a href="negozio/index.html">Negozio</a>
+  <a href="info/come-lavoriamo.html">Come lavoriamo</a>
+  <a href="info/chi-siamo.html">Chi siamo</a>
+  <a href="index.html#carte">Avete carte vecchie?</a>
+  <a href="https://www.youtube.com/channel/UCMpA98BhaHtCu_9YtJSLWdA/" target="_blank" rel="noopener">Canale YouTube</a>
+  <div>
+    <a href="archivio/libri.html">Libri</a>
+    <a href="archivio/film.html">Film</a>
+    <a href="archivio/musica.html">Musica</a>
+    <a href="archivio/documenti.html">Documenti</a>
+    <a href="archivio/monete-francobolli.html">Monete e francobolli</a>
+    <a href="archivio/oggetti.html">Oggetti storici</a>
+    <a href="archivio/orologi-gioielli.html">Orologi e gioielli</a>
+    <a href="archivio/tesi-ricerche.html">Tesi e ricerche</a>
+  </div>
+</nav>
+
+<main id="contenuto">
+
+<section class="apertura" id="inizio">
+  <div class="griglia" id="griglia"></div>
+  <div class="intro">
+    <h1><small>Archivio storico</small>Il Custode</h1>
+    <p>Raccogliamo libri, film, musica e documenti con importanza storica. Oggi in digitale, negli anni anche dal vivo.</p>
+    <p>Il cuore è nei libri antichi che nessuno ha ancora trascritto: li riportiamo in un testo che si legge e si cerca.</p>
+    <div class="filtri" role="group" aria-label="Evidenzia un tipo di materiale">
+      <button type="button" data-tipo="libri">Libri</button>
+      <button type="button" data-tipo="film">Film</button>
+      <button type="button" data-tipo="musica">Musica</button>
+      <button type="button" data-tipo="documenti">Documenti</button>
+      <button type="button" data-tipo="monete">Monete e francobolli</button>
+      <button type="button" data-tipo="oggetti">Oggetti</button>
+    </div>
+  </div>
+  <p class="nota-ia">Le fotografie degli oggetti sono illustrative, create con intelligenza artificiale.</p>
+</section>
+
+<section class="frase" hidden><p></p></section>
+
+<img class="veduta" src="img/foto/archivio.webp" alt="Scaffali di un archivio con faldoni colorati e una scala di legno" loading="lazy" data-riserva="" width="1920" height="1080">
+
+<section class="reparti" id="archivio">
+  <header><h2>L’archivio</h2><p>Si consulta gratis. <a class="cerca-ovunque" href="archivio/index.html">Cercate in tutto l’archivio</a></p></header>
+  <ul>
+    <li data-categoria="libri" style="--c:var(--zucchero)"><a href="archivio/libri.html"><h3>Libri</h3><p>I libri antichi che nessuno ha ancora trascritto, riportati in un testo che si legge e si cerca.</p><img src="img/disegni/libro-aperto.svg" alt="" width="400" height="300"></a></li>
+    <li data-categoria="film" style="--c:var(--arancio)"><a href="archivio/film.html"><h3>Film</h3><p>Film, documentari e cinegiornali d’epoca, da guardare gratis sul nostro canale YouTube.</p><img src="img/disegni/film.svg" alt="" width="300" height="400"></a></li>
+    <li data-categoria="musica" style="--c:var(--rosa)"><a href="archivio/musica.html"><h3>Musica</h3><p>Dischi, spartiti e canzoni che hanno accompagnato un’epoca, con chi li ha scritti e chi li ha suonati.</p><img src="img/disegni/disco.svg" alt="" width="300" height="400"></a></li>
+    <li data-categoria="documenti" style="--c:var(--manila)"><a href="archivio/documenti.html"><h3>Documenti</h3><p>Lettere, mappe, fotografie e carte di famiglia: la storia scritta da chi non pensava di farla.</p><img src="img/disegni/manoscritto.svg" alt="" width="300" height="400"></a></li>
+    <li data-categoria="monete-francobolli" style="--c:var(--acqua)"><a href="archivio/monete-francobolli.html"><h3>Monete e francobolli</h3><p>Piccoli oggetti di Stato che raccontano re, guerre, confini e prezzi del pane.</p><img src="img/disegni/francobollo.svg" alt="" width="300" height="400"></a></li>
+    <li data-categoria="oggetti" style="--c:var(--paglierino)"><a href="archivio/oggetti.html"><h3>Oggetti storici</h3><p>Cose d’uso che hanno attraversato il tempo e hanno ancora qualcosa da raccontare.</p><img src="img/disegni/chiave.svg" alt="" width="300" height="400"></a></li>
+    <li data-categoria="orologi-gioielli" style="--c:var(--cielo)"><a href="archivio/orologi-gioielli.html"><h3>Orologi e gioielli</h3><p>Quello che si portava addosso: orologi, bracciali e piccoli lussi, con la loro epoca dentro.</p><img src="img/disegni/orologio.svg" alt="" width="300" height="400"></a></li>
+    <li data-categoria="tesi-ricerche" style="--c:var(--lilla)"><a href="archivio/tesi-ricerche.html"><h3>Tesi e ricerche</h3><p>Il lavoro di anni di studio, di solito letto da tre persone. Qui lo possono trovare tutti.</p><img src="img/disegni/tesi.svg" alt="" width="300" height="400"></a></li>
+  </ul>
+</section>
+
+<section class="edizione" id="edizioni">
+  <figure><a href="schede/artiglierie-1918.html"><img class="copertina-vera" src="img/copertine/artiglierie-1918.webp" alt="Copertina originale del 1918" width="670" height="1242"></a></figure>
+  <div class="scheda">
+    <h2>Il primo volume è un manuale di artiglieria del <em>1918</em>.</h2>
+    <dl>
+      <div><dt>Titolo</dt><dd>Note sul puntamento e tiro delle artiglierie</dd></div>
+      <div><dt>Autore</dt><dd>Comando della 1ª Armata</dd></div>
+      <div><dt>Collana</dt><dd>Biblioteca della Grande Guerra</dd></div>
+      <div><dt>Formato</dt><dd><span class="solo-aperto">PDF 3,99 €, qui sul sito</span><span class="solo-chiuso">eBook Kindle, presto in PDF qui sul sito</span></dd></div>
+    </dl>
+    <a class="tasto" href="schede/artiglierie-1918.html">Apri la scheda</a>
+  </div>
+</section>
+
+<section class="metodo" id="metodo">
+  <div class="metodo-testa">
+    <h2>Come un libro torna a farsi leggere</h2>
+    <img src="img/foto/mani.webp" alt="Mani che sfogliano un libro antico su un tavolo di legno" loading="lazy" data-riserva="" width="1920" height="1280">
+  </div>
+  <ol>
+    <li><h3>Lo troviamo</h3><p>In uno sgombero, a un mercatino, in una biblioteca. Controlliamo che i diritti siano scaduti.</p></li>
+    <li><h3>Lo trascriviamo</h3><p>Pagina per pagina, dalla scansione al testo, con l’aiuto dell’intelligenza artificiale.</p></li>
+    <li><h3>Lo controlliamo</h3><p>Ogni testo viene revisionato e approvato. Se un dato non è sicuro, lo scriviamo.</p></li>
+    <li><h3>Lo mettiamo a disposizione</h3><p>Nell’archivio si legge. Nel negozio si comprano il PDF e l’ebook.</p></li>
+  </ol>
+  <p class="oltre"><a href="info/come-lavoriamo.html">Come usiamo l’intelligenza artificiale</a></p>
+</section>
+
+<section class="negozio" id="negozio">
+  <header><h2>Il negozio</h2><p class="solo-aperto">Comprare qui costa meno che su Amazon, e quasi tutto resta all’archivio.</p><p class="solo-chiuso">Apre a breve.</p></header>
+  <div class="scaffale">
+    <article><img src="img/foto/libro.webp" alt="" loading="lazy" data-riserva="img/disegni/libro.svg" width="975" height="1300"><h3><a href="negozio/index.html#classici">Libri in PDF e per Kindle</a></h3><p class="solo-aperto">Si scaricano subito.</p><p class="solo-chiuso">45 classici in arrivo.</p></article>
+    <article><img src="img/foto/scaffale-verticale.webp" alt="" loading="lazy" data-riserva="img/disegni/scaffale.svg" width="975" height="1300"><h3>Libri usati e antichi</h3><p>In arrivo.</p></article>
+    <article><img src="img/foto/moneta-verticale.webp" alt="" loading="lazy" data-riserva="img/disegni/moneta.svg" width="975" height="1300"><h3>Monete e francobolli</h3><p>In arrivo.</p></article>
+    <article><img src="img/foto/chiave.webp" alt="" loading="lazy" data-riserva="img/disegni/chiave.svg" width="975" height="1300"><h3>Oggetti storici</h3><p>In arrivo.</p></article>
+  </div>
+  <p class="nota-ia">Immagini illustrative create con intelligenza artificiale: non sono i pezzi in vendita.</p>
+</section>
+
+<section class="dietro">
+  <h2>Dietro al Custode c’è <em>una persona</em></h2>
+  <div><p>Luca Ramacciato, Vicenza. Laureato in Lettere, con una <a href="schede/tesi-vicenza-1943-45.html">tesi sui bombardamenti di Vicenza</a>. Cerca, raccoglie e risponde di ogni testo pubblicato.</p><a class="tasto" href="info/chi-siamo.html">Chi siamo</a></div>
+</section>
+
+<section class="carte" id="carte">
+  <img src="img/foto/soffitta.webp" alt="Una soffitta con un baule e una scatola pieni di libri e lettere" loading="lazy" data-riserva="" width="1920" height="1280">
+  <h2>Avete carte vecchie <em>in soffitta?</em></h2>
+  <div>
+    <p>Libri, lettere, fotografie, documenti di famiglia. Prima di buttarli, faceteli vedere: possiamo digitalizzarli e lasciarveli, oppure valutarne l’acquisto.</p>
+    <a class="tasto" style="margin-top:20px" href="https://wa.me/393277737115" target="_blank" rel="noopener">Scrivici su WhatsApp</a>
+    <p style="margin-top:14px">Oppure <a href="mailto:ramacciatoservizi@gmail.com">ramacciatoservizi@gmail.com</a></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p class="grande">Il Custode</p>
+  <div>
+    <p>Archivio Storico<br>archivioilcustode.it</p>
+    <p><a href="https://www.youtube.com/channel/UCMpA98BhaHtCu_9YtJSLWdA/" target="_blank" rel="noopener">Canale YouTube</a><br><a href="info/come-lavoriamo.html">Come lavoriamo</a><br><a href="info/chi-siamo.html">Chi siamo</a><br><span class="solo-aperto"><a href="negozio/condizioni-di-vendita.html">Condizioni di vendita</a><br></span><a href="info/privacy.html">Privacy e cookie</a><span class="solo-statistiche"><br><button type="button" class="link preferenze-cookie">Preferenze cookie</button></span></p>
+    <p>Vicenza<br>P.IVA 04400570240</p>
+  </div>
+  <p class="nota">Trascrizioni ed edizioni moderne sono realizzate con l’aiuto dell’intelligenza artificiale, poi revisionate e approvate. Le immagini illustrative sono create con intelligenza artificiale. <a href="info/come-lavoriamo.html#ia">Come la usiamo</a></p>
+  <p class="firma"><span>Sito prodotto e mantenuto da</span><a href="https://studiodigitalitalia.it" target="_blank" rel="noopener"><img src="img/logo-studio-dgtl.svg" alt="studio dgtl" width="79" height="20" loading="lazy"></a></p>
+</footer>
+
+<script src="dati/prodotti.js"></script>
+<script src="codice/negozio.js"></script>
+<script src="dati/titoli.js"></script>
+<script src="codice/scorrevoli.js"></script>
+<script src="dati/griglia.js"></script>
+<script src="codice/sito.js"></script>
+<script src="codice/consenso.js"></script>
+</body>
+</html>

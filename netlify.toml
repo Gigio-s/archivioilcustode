@@ -1,0 +1,40 @@
+# Il Custode - impostazioni Netlify, dal manuale siti di Studio Digital Italia
+# Nessuna build: il sito e' HTML statico.
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains"
+    Cache-Control = "public, max-age=0, must-revalidate"
+    # Per ora controlla e basta. Dopo la prova online togliere "-Report-Only" per attivarla.
+    # Quando si accende il negozio o le statistiche vanno aggiunti gli indirizzi: elenco in LEGGIMI.md
+    Content-Security-Policy-Report-Only = "default-src 'self'; img-src 'self' data:; font-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'"
+
+[[headers]]
+  for = "/font/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/negozio/grazie.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-store"
+
+# Le note di lavoro non si leggono dal sito
+[[redirects]]
+  from = "/LEGGIMI.md"
+  to = "/404.html"
+  status = 404
+  force = true
+[[redirects]]
+  from = "/netlify.toml"
+  to = "/404.html"
+  status = 404
+  force = true
