@@ -3,7 +3,7 @@
 :root{
   --carta:#e9ebe5; --bianco:#fbfbf8; --inchiostro:#1b1d1f; --grigio:#5b605d; --filo:#c4c9c0;
   /* i colori delle cartelline d'archivio */
-  --paglierino:#ebd48a; --zucchero:#8da8be; --rosa:#e0aca2; --acqua:#a5c1b0; --manila:#c9ae84; --arancio:#dda27c; --lilla:#b8b2c8; --cielo:#a9bfe0;
+  --paglierino:#ebd48a; --zucchero:#8da8be; --rosa:#e0aca2; --acqua:#a5c1b0; --manila:#c9ae84; --arancio:#dda27c; --lilla:#b8b2c8; --cielo:#a9bfe0; --salvia:#b9cfa4;
   --lato:clamp(16px,2.35vw,44px); --aria:clamp(72px,11vw,170px);
 }
 *{box-sizing:border-box;margin:0}
@@ -334,7 +334,7 @@ main>.apri-pagina:first-child,main>.testo:first-child,main>.persona:first-child{
 /* Oggetti senza sfondo nelle anteprime della home */
 .ante.ritaglio{overflow:visible;height:calc(var(--h)*.86);width:calc(var(--h)*.86*var(--f));margin-block:calc(var(--h)*.07);filter:drop-shadow(0 7px 8px rgb(30 25 15/.28))}
 .ante.ritaglio img{object-fit:contain}
-.reparti li:is([data-categoria=oggetti],[data-categoria=orologi-gioielli]) .nastro{gap:clamp(22px,3vw,46px);--h:clamp(150px,19vw,230px)}
+.reparti li:is([data-categoria=oggetti],[data-categoria=orologi-gioielli],[data-categoria=spille-giocattoli]) .nastro{gap:clamp(22px,3vw,46px);--h:clamp(150px,19vw,230px)}
 .foto-oggetto.una{grid-template-columns:minmax(0,1fr);max-width:640px}
 /* Torna indietro, fra la testata e l’inizio della pagina */
 .torna{margin:0;padding:6px var(--lato) 0;font-size:17px}

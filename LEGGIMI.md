@@ -1,12 +1,13 @@
 # Il Custode - archivioilcustode.it
 
-Versione 12, 25/12/2026. Adattata al "Manuale di creazione siti web" di Studio Digital Italia, v1.2.
+Versione 13, 25/12/2026. Adattata al "Manuale di creazione siti web" di Studio Digital Italia, v1.2.
 Sito statico HTML + CSS + JS, senza framework. Questa cartella e' il contenuto della repo.
 Questo file non si legge dal sito: netlify.toml lo blocca.
 
 ## Dove si cambia cosa
 - dati/titoli.js: titoli dell'archivio. "tag" sono le etichette con il cancelletto, "cerca" le parole in piu' che la ricerca trova. Se si cambia un tag, cambiarlo anche nella scheda (riga "etichette")
 - archivio/index.html: la pagina "Tutto l'archivio". Si riempie da sola da dati/titoli.js (codice in codice/archivio.js). Quando una categoria vuota riceve i primi titoli, la sua sezione va aggiornata copiando quella di un'altra
+- Categorie: dal 25/12/2026 c'e' anche "Spille e giocattoli" (colore --salvia). Per una categoria nuova servono: pagina in archivio/, menu di tutte le pagine, riga in index.html, sezione in archivio/index.html, disegno in img/disegni, colore in stile.css
 - dati/prodotti.js: libri in vendita e prezzi. Il prezzo si scrive solo li'
 - dati/griglia.js: foto della prima pagina
 - dati/pagamenti.js: negozio aperto o chiuso

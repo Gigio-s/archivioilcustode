@@ -2777,6 +2777,191 @@ const VOCI = {
     "anni-novanta"
    ],
    "cerca": "Metà degli anni Novanta Serie di 34 spille con ritratto Metallo e resina Il nome sul cartiglio. Dietro: Sport, Lineva, FCB"
+  },
+  {
+   "id": "bottiglia-in-vetro-ambra",
+   "titolo": "Bottiglia quadrata in vetro ambra",
+   "breve": "Bottiglia ambra",
+   "anno": "Ipotesi: 1880-1950",
+   "testo": "Quadrata, scura e senza marchi. Ha ancora il suo tappo di sughero.",
+   "immagine": "img/oggetti/bottiglia-vetro-ambra-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/bottiglia-vetro-ambra-ritaglio.webp",
+   "formaRitaglio": 0.562,
+   "azione": "Leggi la scheda",
+   "link": "schede/bottiglia-in-vetro-ambra.html",
+   "altro": "img/oggetti/bottiglia-vetro-ambra-base.webp",
+   "tag": [
+    "vetro",
+    "casa",
+    "ottocento"
+   ],
+   "cerca": "Tra la fine dell’Ottocento e la metà del Novecento. È un’ipotesi Bottiglia con tappo di sughero Vetro color ambra, sughero Nessuna"
+  },
+  {
+   "id": "sigillo-per-ceralacca-in-metallo",
+   "titolo": "Sigillo per ceralacca, mai inciso",
+   "breve": "Sigillo mai inciso",
+   "anno": "Ipotesi: primo Novecento",
+   "testo": "Un sigillo per ceralacca con la base liscia: le iniziali non sono mai state incise.",
+   "immagine": "img/oggetti/sigillo-ceralacca-metallo-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/sigillo-ceralacca-metallo-ritaglio.webp",
+   "formaRitaglio": 0.408,
+   "azione": "Leggi la scheda",
+   "link": "schede/sigillo-per-ceralacca-in-metallo.html",
+   "altro": "img/oggetti/sigillo-ceralacca-metallo-base.webp",
+   "ritaglioAltro": "img/oggetti/sigillo-ceralacca-metallo-ritaglio-retro.webp",
+   "formaGiro": 1.313,
+   "tag": [
+    "scrittura",
+    "novecento"
+   ],
+   "cerca": "Primo Novecento. È un’ipotesi Sigillo da scrivania Metallo color argento. Non ancora analizzato Nessuna. La base è liscia"
+  },
+  {
+   "id": "timbro-in-legno-e-metallo",
+   "titolo": "Timbro in legno e metallo",
+   "breve": "Timbro in legno",
+   "anno": "Ipotesi: 1900-1950",
+   "testo": "Un vecchio timbro con il manico di legno. Il testo c’è, ma per ora non si legge.",
+   "immagine": "img/oggetti/timbro-in-legno-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/timbro-in-legno-ritaglio.webp",
+   "formaRitaglio": 0.683,
+   "azione": "Leggi la scheda",
+   "link": "schede/timbro-in-legno-e-metallo.html",
+   "altro": "img/oggetti/timbro-in-legno-base.webp",
+   "ritaglioAltro": "img/oggetti/timbro-in-legno-ritaglio-retro.webp",
+   "tag": [
+    "scrittura",
+    "novecento"
+   ],
+   "cerca": "Prima metà del Novecento. È un’ipotesi Timbro da ufficio o da bottega Legno tornito e metallo Un testo in rilievo, non ancora letto"
+  },
+  {
+   "id": "reliquia-anfrosina-berardi",
+   "titolo": "Libretto con reliquia di Anfrosina Berardi",
+   "breve": "Anfrosina Berardi",
+   "anno": "prima del 2021",
+   "testo": "Un libretto tascabile dedicato a una bambina abruzzese morta a dodici anni nel 1933.",
+   "immagine": "img/oggetti/reliquia-anfrosina-berardi-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/reliquia-anfrosina-berardi-ritaglio.webp",
+   "formaRitaglio": 0.677,
+   "azione": "Leggi la scheda",
+   "link": "schede/reliquia-anfrosina-berardi.html",
+   "altro": "img/oggetti/reliquia-anfrosina-berardi-retro.webp",
+   "ritaglioAltro": "img/oggetti/reliquia-anfrosina-berardi-ritaglio-retro.webp",
+   "tag": [
+    "religioso",
+    "ricordo",
+    "novecento"
+   ],
+   "cerca": "Prima del 2021, probabilmente secondo Novecento. È un’ipotesi Custodia devozionale con placchetta, reliquia e preghiera Placchetta in metallo, stoffa, carta, custodia rigida SERVA DI DIO ANFROSINA BERARDI. EX INDUMENTIS"
+  },
+  {
+   "id": "tagliacarte-val-gardena-1923",
+   "titolo": "Tagliacarte dalla Val Gardena",
+   "breve": "Tagliacarte 1923",
+   "anno": "1923",
+   "testo": "Intagliato in Val Gardena, con luogo, date e firma scritti a penna sul retro.",
+   "immagine": "img/oggetti/tagliacarte-val-gardena-1923-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/tagliacarte-val-gardena-1923-ritaglio.webp",
+   "formaRitaglio": 0.256,
+   "azione": "Leggi la scheda",
+   "link": "schede/tagliacarte-val-gardena-1923.html",
+   "altro": "img/oggetti/tagliacarte-val-gardena-1923-retro.webp",
+   "ritaglioAltro": "img/oggetti/tagliacarte-val-gardena-1923-ritaglio-retro.webp",
+   "tag": [
+    "scrittura",
+    "anni-venti",
+    "ricordo"
+   ],
+   "cerca": "Agosto 1923, scritto sull’oggetto Tagliacarte intagliato a mano, ricordo di un soggiorno Legno, in parte dipinto Dietro: G.E.C.V. Selva Val Gardena Trentino 16-31.VIII.1923, e una firma"
+  },
+  {
+   "id": "busto-di-nefertiti-in-pietra",
+   "titolo": "Busto di Nefertiti in pietra",
+   "breve": "Nefertiti",
+   "anno": "Ipotesi: 1950-2000",
+   "testo": "Un ricordo di viaggio in pietra venata, copia del busto trovato in Egitto nel 1912.",
+   "immagine": "img/oggetti/busto-nefertiti-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/busto-nefertiti-ritaglio.webp",
+   "formaRitaglio": 0.617,
+   "azione": "Leggi la scheda",
+   "link": "schede/busto-di-nefertiti-in-pietra.html",
+   "altro": "img/oggetti/busto-nefertiti-retro.webp",
+   "ritaglioAltro": "img/oggetti/busto-nefertiti-ritaglio-retro.webp",
+   "tag": [
+    "pietra",
+    "ricordo",
+    "novecento"
+   ],
+   "cerca": "Secondo Novecento. È un’ipotesi Souvenir, scultura da tavolo Pietra chiara venata, forse alabastro Nessuna"
+  },
+  {
+   "id": "teschio-decorativo",
+   "titolo": "Teschio decorativo",
+   "breve": "Teschio",
+   "anno": "Novecento, ipotesi",
+   "testo": "Una riproduzione con la base piatta e le suture incise a una a una.",
+   "immagine": "img/oggetti/teschio-decorativo-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/teschio-decorativo-ritaglio.webp",
+   "formaRitaglio": 0.617,
+   "azione": "Leggi la scheda",
+   "link": "schede/teschio-decorativo.html",
+   "altro": "img/oggetti/teschio-decorativo-lato.webp",
+   "ritaglioAltro": "img/oggetti/teschio-decorativo-ritaglio-retro.webp",
+   "tag": [
+    "teschio",
+    "casa",
+    "novecento"
+   ],
+   "cerca": "Novecento. È un’ipotesi Oggetto decorativo a forma di teschio Forse resina. Non ancora analizzata Nessuna"
+  },
+  {
+   "id": "cucchiaio-con-manico-in-argento",
+   "titolo": "Cucchiaio da servizio con manico lavorato",
+   "breve": "Cucchiaio lavorato",
+   "anno": "Ipotesi: 1880-1920",
+   "testo": "Volute, foglie e un medaglione senza iniziali. Il punzone sembra quello dell’argento.",
+   "immagine": "img/oggetti/cucchiaio-manico-argento-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/cucchiaio-manico-argento-ritaglio.webp",
+   "formaRitaglio": 0.296,
+   "azione": "Leggi la scheda",
+   "link": "schede/cucchiaio-con-manico-in-argento.html",
+   "altro": "img/oggetti/cucchiaio-manico-argento-retro.webp",
+   "ritaglioAltro": "img/oggetti/cucchiaio-manico-argento-ritaglio-retro.webp",
+   "tag": [
+    "casa",
+    "novecento"
+   ],
+   "cerca": "Tra la fine dell’Ottocento e i primi del Novecento. È un’ipotesi Cucchiaio da portata Manico in metallo, forse argento. Paletta forse in corno Un piccolo punzone sul manico, sembra 800"
+  },
+  {
+   "id": "vaso-a-tripode-con-figure-classiche",
+   "titolo": "Vaso a tripode con figure classiche",
+   "breve": "Vaso a tripode",
+   "anno": "Novecento, ipotesi",
+   "testo": "Un corteo di musici e danzatrici gira intorno a un vaso su tre piedi.",
+   "immagine": "img/oggetti/vaso-figure-classiche-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/vaso-figure-classiche-ritaglio.webp",
+   "formaRitaglio": 0.488,
+   "azione": "Leggi la scheda",
+   "link": "schede/vaso-a-tripode-con-figure-classiche.html",
+   "altro": "img/oggetti/vaso-figure-classiche-retro.webp",
+   "ritaglioAltro": "img/oggetti/vaso-figure-classiche-ritaglio-retro.webp",
+   "tag": [
+    "casa",
+    "novecento"
+   ],
+   "cerca": "Novecento. È un’ipotesi Vaso ornamentale su tre piedi Forse resina color terracotta. Non ancora analizzata Nessuna trovata"
   }
  ],
  "orologi-gioielli": [
@@ -2957,6 +3142,85 @@ const VOCI = {
    "cerca": "Anni Sessanta. È un’ipotesi Orologio da polso, probabilmente a carica manuale Oro, secondo una scheda di vendita trovata in rete con gli stessi numeri del fondello. Il punzone non si vede nelle foto TISSOT. Dietro: USE KEY N° 315T"
   },
   {
+   "id": "yema-quartz-digitale",
+   "titolo": "Yema Quartz digitale",
+   "breve": "Yema digitale",
+   "anno": "Ipotesi: 1975-1990",
+   "testo": "Un digitale francese con i giorni della settimana in italiano.",
+   "immagine": "img/oggetti/yema-digitale-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/yema-digitale-ritaglio.webp",
+   "formaRitaglio": 0.36,
+   "azione": "Leggi la scheda",
+   "link": "schede/yema-quartz-digitale.html",
+   "tag": [
+    "orologio",
+    "digitale",
+    "quarzo",
+    "francia"
+   ],
+   "cerca": "Fine anni Settanta o anni Ottanta. È un’ipotesi Orologio digitale da polso Acciaio e metallo dorato consumato YEMA, HR MN S/D, DO LU MA ME GI VE SA, QUARTZ"
+  },
+  {
+   "id": "swatch-sole-mio-gm124",
+   "titolo": "Swatch «Sole Mio»",
+   "breve": "Swatch «Sole Mio»",
+   "anno": "1994",
+   "testo": "Il golfo di Napoli su un orologio svizzero. Il panorama continua sul cinturino.",
+   "immagine": "img/oggetti/swatch-o-sole-mio-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/swatch-o-sole-mio-ritaglio.webp",
+   "formaRitaglio": 0.617,
+   "azione": "Leggi la scheda",
+   "link": "schede/swatch-sole-mio-gm124.html",
+   "tag": [
+    "orologio",
+    "swatch",
+    "quarzo",
+    "anni-novanta"
+   ],
+   "cerca": "1994, secondo i collezionisti Orologio al quarzo da polso Plastica trasparente verde SWATCH"
+  },
+  {
+   "id": "swatch-irony-in-acciaio",
+   "titolo": "Swatch Irony in acciaio",
+   "breve": "Swatch Irony",
+   "anno": "Ipotesi: dal 1993",
+   "testo": "Uno Swatch tutto d’acciaio, con un gioco di parole nel nome.",
+   "immagine": "img/oggetti/swatch-irony-acciaio-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/swatch-irony-acciaio-ritaglio.webp",
+   "formaRitaglio": 0.35,
+   "azione": "Leggi la scheda",
+   "link": "schede/swatch-irony-in-acciaio.html",
+   "altro": "img/oggetti/swatch-irony-acciaio-retro.webp",
+   "tag": [
+    "orologio",
+    "swatch",
+    "quarzo",
+    "anni-novanta"
+   ],
+   "cerca": "Dagli anni Novanta in poi. È un’ipotesi Orologio al quarzo da polso Acciaio Dietro: STAINLESS STEEL, PATENTED WATERRESISTANT, SWISS MADE"
+  },
+  {
+   "id": "odien-con-datario",
+   "titolo": "Odien con datario",
+   "breve": "Odien",
+   "anno": "Ipotesi: anni Settanta",
+   "testo": "Un orologio con una marca sconosciuta e la data ferma sul 30.",
+   "immagine": "img/oggetti/odien-con-datario-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/odien-con-datario-ritaglio.webp",
+   "formaRitaglio": 0.381,
+   "azione": "Leggi la scheda",
+   "link": "schede/odien-con-datario.html",
+   "tag": [
+    "orologio",
+    "anni-settanta"
+   ],
+   "cerca": "Anni Settanta. È un’ipotesi Orologio da polso con la data Metallo color acciaio ODIEN, ANTICHOC"
+  },
+  {
    "id": "veglia-swiss-appella",
    "titolo": "Veglia Swiss Appella, piccola sveglia",
    "breve": "Sveglia Veglia",
@@ -3060,6 +3324,190 @@ const VOCI = {
     "da-donna"
    ],
    "cerca": "Dagli anni Venti ai Cinquanta del Novecento. È un’ipotesi Bracciale da sera, bigiotteria Pietre trasparenti, che dalle foto sembrano strass, montate su metallo Nessuna trovata finora"
+  }
+ ],
+ "spille-giocattoli": [
+  {
+   "id": "olivia-pieghevole-bronco",
+   "titolo": "Olivia pieghevole",
+   "breve": "Olivia",
+   "anno": "1978 circa",
+   "testo": "La fidanzata di Braccio di Ferro in versione pieghevole. La marca è sotto le scarpe.",
+   "immagine": "img/oggetti/olivia-pieghevole-bronco-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/olivia-pieghevole-bronco-ritaglio.webp",
+   "formaRitaglio": 0.3,
+   "azione": "Leggi la scheda",
+   "link": "schede/olivia-pieghevole-bronco.html",
+   "altro": "img/oggetti/olivia-pieghevole-bronco-retro.webp",
+   "tag": [
+    "giocattolo",
+    "fumetti",
+    "anni-settanta"
+   ],
+   "cerca": "1978 circa Pupazzo pieghevole Gomma o plastica morbida, con un’anima flessibile Sotto le scarpe: BRONCO CD e © BY K.F.S."
+  },
+  {
+   "id": "spilla-mondiali-usa-94",
+   "titolo": "Spilla dei Mondiali USA ’94",
+   "breve": "Mondiali USA ’94",
+   "anno": "1991-1994",
+   "testo": "La spilla ufficiale dei Mondiali persi ai rigori. Dietro c’è una data che non è quella del torneo.",
+   "immagine": "img/oggetti/spilla-usa-94-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/spilla-usa-94-ritaglio.webp",
+   "formaRitaglio": 0.671,
+   "azione": "Leggi la scheda",
+   "link": "schede/spilla-mondiali-usa-94.html",
+   "altro": "img/oggetti/spilla-usa-94-retro.webp",
+   "ritaglioAltro": "img/oggetti/spilla-usa-94-ritaglio-retro.webp",
+   "tag": [
+    "spilla",
+    "calcio",
+    "anni-novanta"
+   ],
+   "cerca": "Tra il 1991 e il 1994 Spilla ufficiale dei Mondiali di calcio Metallo dorato e smalto Davanti: WorldCup USA94. Dietro: © 1991 WC’94/ISL"
+  },
+  {
+   "id": "spilla-burghy",
+   "titolo": "Spilla Burghy",
+   "breve": "Burghy",
+   "anno": "1981-1996",
+   "testo": "Il ricordo del fast food di San Babila, ritrovo dei paninari.",
+   "immagine": "img/oggetti/spilla-burghy-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/spilla-burghy-ritaglio.webp",
+   "formaRitaglio": 0.973,
+   "azione": "Leggi la scheda",
+   "link": "schede/spilla-burghy.html",
+   "tag": [
+    "spilla",
+    "pubblicita",
+    "milano",
+    "anni-ottanta"
+   ],
+   "cerca": "Tra il 1981 e il 1996 Spilla pubblicitaria rotonda Metallo e plastica BURGHY"
+  },
+  {
+   "id": "spilla-ananas-fresh",
+   "titolo": "Spilla «Fresh» con l’ananas",
+   "breve": "Ananas «Fresh»",
+   "anno": "Ipotesi: 1980-2000",
+   "testo": "Un ananas azzurro con la scritta «fresh». Nessuna marca, molto buonumore.",
+   "immagine": "img/oggetti/spilla-ananas-fresh-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/spilla-ananas-fresh-ritaglio.webp",
+   "formaRitaglio": 0.929,
+   "azione": "Leggi la scheda",
+   "link": "schede/spilla-ananas-fresh.html",
+   "altro": "img/oggetti/spilla-ananas-fresh-retro.webp",
+   "ritaglioAltro": "img/oggetti/spilla-ananas-fresh-ritaglio-retro.webp",
+   "tag": [
+    "spilla",
+    "anni-ottanta"
+   ],
+   "cerca": "Anni Ottanta o Novanta. È un’ipotesi Spilla da vestito Plastica smaltata, spilla in metallo FRESH"
+  },
+  {
+   "id": "distintivo-cortina-scoiattolo",
+   "titolo": "Distintivo di Cortina",
+   "breve": "Scoiattolo di Cortina",
+   "anno": "prima del 1995",
+   "testo": "Lo scoiattolo rosso di Cortina, firmato dalla ditta milanese che fa la Coppa del Mondo.",
+   "immagine": "img/oggetti/distintivo-cortina-scoiattolo-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/distintivo-cortina-scoiattolo-ritaglio.webp",
+   "formaRitaglio": 0.894,
+   "azione": "Leggi la scheda",
+   "link": "schede/distintivo-cortina-scoiattolo.html",
+   "altro": "img/oggetti/distintivo-cortina-scoiattolo-retro.webp",
+   "ritaglioAltro": "img/oggetti/distintivo-cortina-scoiattolo-ritaglio-retro.webp",
+   "tag": [
+    "distintivo",
+    "montagna",
+    "cortina"
+   ],
+   "cerca": "Prima del 1995 Distintivo turistico Metallo dorato e smalto Davanti: CORTINA. Dietro: BERTONI MILANO"
+  },
+  {
+   "id": "spilla-csc-charleroi",
+   "titolo": "Spilla del sindacato CSC di Charleroi",
+   "breve": "Sindacato CSC",
+   "anno": "Ipotesi: 1980-2000",
+   "testo": "La spilla di un sindacato belga, a forma di mappa. Come è arrivata qui non lo sappiamo.",
+   "immagine": "img/oggetti/spilla-csc-charleroi-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/spilla-csc-charleroi-ritaglio.webp",
+   "formaRitaglio": 0.925,
+   "azione": "Leggi la scheda",
+   "link": "schede/spilla-csc-charleroi.html",
+   "altro": "img/oggetti/spilla-csc-charleroi-retro.webp",
+   "ritaglioAltro": "img/oggetti/spilla-csc-charleroi-ritaglio-retro.webp",
+   "formaGiro": 1.436,
+   "tag": [
+    "spilla",
+    "politica",
+    "belgio"
+   ],
+   "cerca": "Anni Ottanta o Novanta. È un’ipotesi Spilla di un sindacato belga Metallo e smalto CSC, CHARLEROI SAMBRE ET MEUSE - THUIN"
+  },
+  {
+   "id": "spilla-polonia-aquila",
+   "titolo": "Spilla della Polonia",
+   "breve": "Aquila polacca",
+   "anno": "Ipotesi: dopo il 1989",
+   "testo": "La bandiera, l’aquila e una corona che per più di quarant’anni non si poté mettere.",
+   "immagine": "img/oggetti/spilla-polonia-aquila-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/spilla-polonia-aquila-ritaglio.webp",
+   "formaRitaglio": 1.503,
+   "azione": "Leggi la scheda",
+   "link": "schede/spilla-polonia-aquila.html",
+   "tag": [
+    "spilla",
+    "polonia"
+   ],
+   "cerca": "Probabilmente dopo il 1989. È un’ipotesi Spilla con la bandiera polacca Metallo e smalto Nessuna"
+  },
+  {
+   "id": "spilla-minnie-disney",
+   "titolo": "Spilla di Minnie, sul suo cartoncino",
+   "breve": "Minnie",
+   "anno": "Ipotesi: 1980-2000",
+   "testo": "Minnie in scarpe da ginnastica, ancora sul cartoncino con cui fu venduta.",
+   "immagine": "img/oggetti/spilla-minnie-disney-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/spilla-minnie-disney-ritaglio.webp",
+   "formaRitaglio": 1.068,
+   "azione": "Leggi la scheda",
+   "link": "schede/spilla-minnie-disney.html",
+   "tag": [
+    "spilla",
+    "disney",
+    "anni-ottanta"
+   ],
+   "cerca": "Anni Ottanta o Novanta. È un’ipotesi Spilla da collezione, mai staccata dal cartoncino Metallo e smalto, cartoncino nero Sul cartoncino: ©Disney"
+  },
+  {
+   "id": "flacone-biancaneve-disney",
+   "titolo": "Flacone di Biancaneve",
+   "breve": "Biancaneve",
+   "anno": "Ipotesi: fine anni Ottanta",
+   "testo": "Un flacone con la testa che si svita e due indizi sotto la base che non vanno d’accordo.",
+   "immagine": "img/oggetti/flacone-biancaneve-disney-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/flacone-biancaneve-disney-ritaglio.webp",
+   "formaRitaglio": 0.285,
+   "azione": "Leggi la scheda",
+   "link": "schede/flacone-biancaneve-disney.html",
+   "altro": "img/oggetti/flacone-biancaneve-disney-retro.webp",
+   "ritaglioAltro": "img/oggetti/flacone-biancaneve-disney-ritaglio-retro.webp",
+   "tag": [
+    "giocattolo",
+    "disney",
+    "anni-ottanta"
+   ],
+   "cerca": "Fine anni Ottanta, forse primi Novanta. È un’ipotesi Flacone a forma di personaggio, forse per bagnoschiuma Plastica Sotto: © Walt Disney Productions, All rights reserved, e il simbolo con il numero 3"
   }
  ],
  "tesi-ricerche": [
