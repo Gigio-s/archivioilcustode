@@ -33,7 +33,7 @@ Questo file non si legge dal sito: netlify.toml lo blocca.
 
 ## Decisioni e deroghe al manuale
 - Cartelle in italiano (codice, dati, font, img) invece di assets/: struttura gia' approvata da Luca
-- Statistiche pronte ma spente, finche' Luca non crea i due account e da' i codici
+- Statistiche accese dal 25/12/2026: Clarity e Google Analytics 4, solo dopo il consenso
 - Niente link alla piattaforma ODR: l'Unione europea l'ha chiusa il 20/7/2025
 - Contatti: si conservano 12 mesi. E' una proposta, la conferma Luca
 - Nessun modulo sul sito: meno dati raccolti
@@ -58,8 +58,7 @@ Questo file non si legge dal sito: netlify.toml lo blocca.
 ## Indirizzi da aggiungere alla Content-Security-Policy
 - Negozio: script-src, connect-src, frame-src https://www.paypal.com; img-src https://www.paypalobjects.com;
   connect-src e form-action con l'indirizzo del worker
-- Clarity: script-src e connect-src https://*.clarity.ms
-- Analytics: script-src https://www.googletagmanager.com; connect-src https://*.google-analytics.com https://*.analytics.google.com
+- Clarity e Analytics: gia' aggiunti il 25/12/2026
 Gli elenchi dei fornitori cambiano: controllare in modalita' Report-Only prima di attivare.
 
 ## Immagini create con intelligenza artificiale (Higgsfield)
@@ -71,4 +70,4 @@ Sul sito e' scritto in prima pagina, nel negozio, in fondo a ogni pagina e in Co
 - Visita: Netlify, dati tecnici
 - Contatto diretto: email o WhatsApp, solo quando lo inseriamo
 - Acquisto (negozio spento): PayPal, Cloudflare, Resend
-- Statistiche (spente): Microsoft, Google
+- Statistiche, solo con il consenso: Microsoft, Google

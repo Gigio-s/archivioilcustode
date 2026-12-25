@@ -3,7 +3,7 @@
    Scrivendo almeno un codice compaiono l'avviso, "Preferenze cookie" in fondo e il testo giusto nella pagina Privacy.
    Le statistiche partono SOLO dopo il consenso. I codici sono pubblici, non sono password. */
 const STATISTICHE = {
-  clarity: "",  // esempio: "abc123xyz"
-  google: ""    // esempio: "G-XXXXXXXXXX"
+  clarity: "zyoklnnul8",
+  google: "G-6WF0ZW35M0"
 };
 document.documentElement.dataset.statistiche = STATISTICHE.clarity || STATISTICHE.google ? "si" : "no";
