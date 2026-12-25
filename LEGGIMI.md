@@ -20,6 +20,7 @@ Questo file non si legge dal sito: netlify.toml lo blocca.
 
 ## Italiano e inglese (25/12/2026)
 - Le pagine inglesi stanno in en/, con gli stessi nomi di quelle italiane. In alto c'e' EN o IT: porta alla stessa pagina nell'altra lingua
+- Il sito si ricorda la lingua scelta (codice in fondo a dati/statistiche.js): anche tornando indietro si resta in quella lingua. Per far aprire apposta il testo italiano si aggiunge ?testo=it al link
 - Si modifica solo la pagina italiana. en/, dati/titoli-en.js, dati/prodotti-en.js e dati/griglia-en.js li rifa' il programma di traduzione (Custode 2027, "fuori dal sito", "traduzione inglese.zip"), che avvisa se manca una frase
 - Foto, stile e prezzi sono gli stessi per le due lingue: non ci sono copie
 - Nelle pagine inglesi dei libri e' gia' scelta la versione in inglese moderno, con la sua copertina
