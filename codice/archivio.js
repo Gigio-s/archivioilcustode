@@ -10,7 +10,7 @@
     const cat = sez.dataset.categoria, lista = sez.querySelector(".pezzi"), nome = sez.querySelector("h2").textContent;
     (VOCI[cat] || []).forEach(v => {
       const li = crea("li"), a = crea("a"), quadro = crea("span", "quadro"), fuori = /^https/.test(v.link);
-      a.href = fuori ? v.link : RADICE + v.link;
+      a.href = fuori ? v.link : PAGINE + v.link;
       if (fuori) { a.target = "_blank"; a.rel = "noopener"; }
       const disegno = () => { const s = crea("span", "ante"); s.style.setProperty("--f", v.forma || 0.667); s.append(facciata(v)); return s; };
       if (v.ritaglio || v.immagine) {
@@ -47,10 +47,10 @@
     pareti.forEach(s => {
       const n = per.get(s), q = s.querySelector(".quanti"), voce = indice.querySelector(`[data-vai="${s.dataset.categoria}"]`);
       s.hidden = attivo && !n;
-      if (q) q.textContent = n === 1 ? "1 pezzo" : n + " pezzi";
+      if (q) q.textContent = n === 1 ? L("1 pezzo", "1 piece") : n + L(" pezzi", " pieces");
       if (voce) { voce.querySelector("small").textContent = n; voce.classList.toggle("zero", !n); voce.tabIndex = n ? 0 : -1; }
     });
-    conta.textContent = attivo ? `${tot} su ${pezzi.length}` : `${pezzi.length} pezzi`;
+    conta.textContent = attivo ? `${tot} ${L("su", "of")} ${pezzi.length}` : `${pezzi.length} ${L("pezzi", "pieces")}`;
     pulisci.hidden = !attivo; niente.hidden = tot > 0;
     const c = elenco.querySelector(`[data-tag="${CSS.escape(tag)}"]`);
     elenco.querySelectorAll(".solo-ora").forEach(b => { if (b !== c) b.remove(); });

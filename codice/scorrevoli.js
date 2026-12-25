@@ -92,7 +92,7 @@ if (sezione && (VOCI[sezione.dataset.vetrina] || []).length) {
   let qui = 0, aperta = -1;
   const tessere = tutte.map(v => {
     const li = crea("li"), b = crea("button");
-    b.type = "button"; b.setAttribute("aria-label", `${v.titolo}, ${v.anno}: mostra i dettagli`); b.setAttribute("aria-expanded", "false");
+    b.type = "button"; b.setAttribute("aria-label", `${v.titolo}, ${v.anno}${L(": mostra i dettagli", ": show details")}`); b.setAttribute("aria-expanded", "false");
     b.append(anteprima(v));
     b.addEventListener("click", () => { const i = voci.indexOf(v); apri_(aperta === i ? -1 : i); vai(i); });
     li.append(b);
@@ -110,9 +110,9 @@ if (sezione && (VOCI[sezione.dataset.vetrina] || []).length) {
     aperta = i;
     pezzi.forEach((p, k) => p.firstChild.setAttribute("aria-expanded", String(k === i)));
     info.replaceChildren(); info.classList.toggle("aperta", i >= 0);
-    if (i < 0) { if (voci.length) info.append(crea("p", "invito", voci.length > 1 ? "Scorrete e toccate un’anteprima" : "Toccate l’anteprima")); return; }
+    if (i < 0) { if (voci.length) info.append(crea("p", "invito", voci.length > 1 ? L("Scorrete e toccate un’anteprima", "Scroll and tap a preview") : L("Toccate l’anteprima", "Tap the preview"))); return; }
     const v = voci[i], a = crea("a", "tasto", v.azione);
-    a.href = /^https/.test(v.link) ? v.link : RADICE + v.link;
+    a.href = /^https/.test(v.link) ? v.link : PAGINE + v.link;
     if (/^https/.test(v.link)) { a.target = "_blank"; a.rel = "noopener"; }
     info.append(crea("h3", "", v.titolo), crea("p", "", v.testo));
     if (conFiltri && v.tag) { const p = crea("p", "etichette"); p.append(...v.tag.map(t => bottoneTag(t))); info.append(p); }
@@ -164,7 +164,7 @@ if (sezione && (VOCI[sezione.dataset.vetrina] || []).length) {
     apri_(-1);
     const attivo = !!(tag || parole.length);
     if (conFiltri) {
-      conta.textContent = !voci.length ? "Nessun risultato. Provate con un’altra parola." : attivo ? `${voci.length} su ${tutte.length}` : `${tutte.length} titoli`;
+      conta.textContent = !voci.length ? L("Nessun risultato. Provate con un’altra parola.", "No results. Try another word.") : attivo ? `${voci.length} ${L("su", "of")} ${tutte.length}` : `${tutte.length} ${L("titoli", "titles")}`;
       pulisci.hidden = !attivo; sezione.classList.toggle("vuota", !voci.length);
       let c = elenco.querySelector(`[data-tag="${CSS.escape(tag)}"]`);
       elenco.querySelectorAll(".solo-ora").forEach(b => { if (b !== c) b.remove(); });
@@ -177,14 +177,14 @@ if (sezione && (VOCI[sezione.dataset.vetrina] || []).length) {
   }
   if (conFiltri) {
     const box = crea("div", "filtro"), riga = crea("div", "cerca");
-    campo = crea("input"); campo.type = "search"; campo.placeholder = "Cercate qui"; campo.autocomplete = "off"; campo.enterKeyHint = "search";
-    campo.setAttribute("aria-label", "Cerca in questa categoria");
+    campo = crea("input"); campo.type = "search"; campo.placeholder = L("Cercate qui", "Search here"); campo.autocomplete = "off"; campo.enterKeyHint = "search";
+    campo.setAttribute("aria-label", L("Cerca in questa categoria", "Search this category"));
     let tempo; campo.addEventListener("input", () => { clearTimeout(tempo); tempo = setTimeout(filtra, 120); });
     campo.addEventListener("keydown", e => { if (e.key === "Enter") campo.blur(); });
-    pulisci = crea("button", "pulisci", "Mostra tutto"); pulisci.type = "button";
+    pulisci = crea("button", "pulisci", L("Mostra tutto", "Show all")); pulisci.type = "button";
     pulisci.addEventListener("click", () => { tag = ""; campo.value = ""; filtra(); campo.focus({ preventScroll: true }); });
     conta = crea("p", "conta"); conta.setAttribute("role", "status");
-    elenco = crea("div", "tags"); elenco.setAttribute("role", "group"); elenco.setAttribute("aria-label", "Filtra per tag");
+    elenco = crea("div", "tags"); elenco.setAttribute("role", "group"); elenco.setAttribute("aria-label", L("Filtra per tag", "Filter by tag"));
     const quanti = {}; tutte.forEach(v => (v.tag || []).forEach(t => { quanti[t] = (quanti[t] || 0) + 1; }));
     // nell'elenco i tag che raccolgono almeno due titoli, dal piu' usato. Gli altri stanno nelle schede e nella ricerca
     const scelti = Object.keys(quanti).filter(t => quanti[t] > 1 && quanti[t] < tutte.length).sort((a, b) => quanti[b] - quanti[a] || a.localeCompare(b)).slice(0, 14);
@@ -217,14 +217,14 @@ document.querySelectorAll(".reparti li[data-categoria]").forEach(li => {
   };
   function prepara() {
     pronto = true;
-    const piede = crea("p", "piede"), vai = crea("a", "", "Apri la pagina " + nome); vai.href = pagina;
-    if (!voci.length) { nastro.remove(); piede.append(crea("span", "", "Le prime schede sono in preparazione."), vai); dentro.append(piede); return; }
+    const piede = crea("p", "piede"), vai = crea("a", "", L("Apri la pagina ", "Open the page ") + nome); vai.href = pagina;
+    if (!voci.length) { nastro.remove(); piede.append(crea("span", "", L("Le prime schede sono in preparazione.", "The first entries are in preparation.")), vai); dentro.append(piede); return; }
     nastro.append(...voci.map(v => tessera(v)));
     piede.append(vai); dentro.append(piede);
     if (nastro.scrollWidth <= nastro.clientWidth + 4) { nastro.classList.add("pochi"); return; }
     nastro.append(...voci.map(v => tessera(v, true)));
-    bottone = crea("button", "", fermo ? "Fai scorrere" : "Ferma"); bottone.type = "button"; pausa = fermo;
-    bottone.addEventListener("click", () => { pausa = !pausa; bottone.textContent = pausa ? "Fai scorrere" : "Ferma"; });
+    bottone = crea("button", "", fermo ? L("Fai scorrere", "Play") : L("Ferma", "Pause")); bottone.type = "button"; pausa = fermo;
+    bottone.addEventListener("click", () => { pausa = !pausa; bottone.textContent = pausa ? L("Fai scorrere", "Play") : L("Ferma", "Pause"); });
     piede.append(bottone);
     let sopra = false;
     nastro.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") sopra = true; });

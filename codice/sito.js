@@ -13,9 +13,9 @@ if (griglia) FOTO.forEach((f, i) => {
   fig.dataset.tipo = f.tipo;
   fig.style.setProperty("--n", (i * 7) % FOTO.length); // comparsa sparsa
   const img = new Image();
-  img.onerror = () => { img.onerror = null; img.style.transform = ""; img.src = "img/disegni/" + f.file.replace(/\.\w+$/, ".svg"); };
+  img.onerror = () => { img.onerror = null; img.style.transform = ""; img.src = RADICE + "img/disegni/" + f.file.replace(/\.\w+$/, ".svg"); };
   if (f.zoom) img.style.transform = `scale(${f.zoom})`;
-  img.src = "img/foto/" + f.file;
+  img.src = RADICE + "img/foto/" + f.file;
   img.alt = f.testo;
   const did = document.createElement("figcaption");
   did.textContent = f.testo;
@@ -49,7 +49,7 @@ const apri = document.getElementById("apri"), menu = document.getElementById("me
 const stato = aperto => {
   menu.hidden = !aperto;
   apri.setAttribute("aria-expanded", String(aperto));
-  apri.textContent = aperto ? "Chiudi" : "Menu";
+  apri.textContent = aperto ? L("Chiudi", "Close") : "Menu";
   document.body.style.overflow = aperto ? "hidden" : "";
 };
 apri.addEventListener("click", () => stato(menu.hidden));

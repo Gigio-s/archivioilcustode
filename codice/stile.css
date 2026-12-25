@@ -411,7 +411,7 @@ main>.apri-pagina:first-child,main>.testo:first-child,main>.persona:first-child{
 .niente[hidden]{display:none}
 .cerca-ovunque{display:inline-block;margin-left:.6em;line-height:44px;text-decoration:underline;text-underline-offset:.2em}
 @media(max-width:860px){
-  .tutto-testa{grid-template-columns:1fr}
+  .tutto-testa{grid-template-columns:minmax(0,1fr);overflow-x:clip}
   .tutto .tags{margin:0 calc(var(--lato)*-1)}
   .parete{grid-template-columns:minmax(0,1fr);gap:22px}
   .parete>header{position:static;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 16px}.quanti{margin:0}
@@ -467,3 +467,25 @@ main>.apri-pagina:first-child,main>.testo:first-child,main>.persona:first-child{
 .versioni+.acquisto{margin-top:12px}
 .collane{position:static}
 .collana{justify-content:start}
+
+/* Italiano e inglese: la pagina gemella si apre da qui */
+.testata .destra a.lingua{min-width:32px;text-align:center}
+.nota-lingua{padding:0 var(--lato);margin:0 0 32px;font-size:15px}
+.nota-lingua a{text-decoration:underline}
+/* sul telefono YouTube sta nel menu e in fondo alla pagina */
+@media(max-width:680px){.testata .destra a.lingua{min-width:44px}.testata .destra a[href*="youtube"]{display:none}}
+
+/* Il canale YouTube: in prima pagina e nella pagina Film */
+.canale{background:var(--inchiostro);color:var(--bianco);padding:var(--aria) var(--lato)}
+.canale-testa{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(24px,5vw,80px);align-items:end}
+.canale h2{font-size:clamp(42px,7.4vw,118px);line-height:.98;letter-spacing:-.045em}
+.canale-testa p{font-size:18px;color:#dfe2dc}.canale-testa p+p{margin-top:14px}
+.canale .canale-tasti{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.canale .tasto{background:var(--arancio);color:var(--inchiostro)}.canale .tasto:hover{background:var(--paglierino)}
+.canale .vuoto-dentro{background:none;color:var(--bianco);box-shadow:inset 0 0 0 1px #8b918a}.canale .vuoto-dentro:hover{color:var(--inchiostro)}
+.fotogrammi{list-style:none;padding:0;margin-top:clamp(36px,5vw,80px);display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.6vw,26px)}
+.fotogrammi img,.primo-film img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.fotogrammi a{display:block}.fotogrammi strong{display:block;margin-top:12px;font-weight:600;line-height:1.15}.fotogrammi small,.primo-film small{font-size:15px;color:#c9cdc6}
+.primo-film{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(20px,5vw,80px);align-items:end;margin-top:clamp(36px,5vw,80px)}
+.primo-film>span>*{display:block}.primo-film strong{font-size:clamp(30px,3.6vw,56px);font-weight:600;letter-spacing:-.035em;line-height:1;margin:8px 0 12px}.primo-film>span>span{font-size:18px;color:#dfe2dc}
+@media(max-width:680px){.canale-testa,.primo-film{grid-template-columns:1fr}.fotogrammi{grid-template-columns:1fr 1fr;row-gap:24px}}

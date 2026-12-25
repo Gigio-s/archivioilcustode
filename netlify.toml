@@ -38,3 +38,14 @@
   to = "/404.html"
   status = 404
   force = true
+[[headers]]
+  for = "/en/negozio/grazie.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-store"
+
+# Pagine inglesi che non esistono: avviso in inglese
+[[redirects]]
+  from = "/en/*"
+  to = "/en/404.html"
+  status = 404

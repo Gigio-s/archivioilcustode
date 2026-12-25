@@ -1,6 +1,6 @@
 # Il Custode - archivioilcustode.it
 
-Versione 10, 25/12/2026. Adattata al "Manuale di creazione siti web" di Studio Digital Italia, v1.2.
+Versione 12, 25/12/2026. Adattata al "Manuale di creazione siti web" di Studio Digital Italia, v1.2.
 Sito statico HTML + CSS + JS, senza framework. Questa cartella e' il contenuto della repo.
 Questo file non si legge dal sito: netlify.toml lo blocca.
 
@@ -16,6 +16,13 @@ Questo file non si legge dal sito: netlify.toml lo blocca.
 - Traduzioni: "Nuova traduzione italiana dall'originale [lingua], realizzata con l'aiuto dell'intelligenza artificiale. Esce solo dopo essere stata revisionata e approvata."
 - Trascrizioni: "Trascrizione realizzata con l'aiuto dell'intelligenza artificiale, revisionata e approvata prima dell'uscita."
 - Mai scrivere "da una persona" o il nome di Luca
+
+## Italiano e inglese (25/12/2026)
+- Le pagine inglesi stanno in en/, con gli stessi nomi di quelle italiane. In alto c'e' EN o IT: porta alla stessa pagina nell'altra lingua
+- Si modifica solo la pagina italiana. en/, dati/titoli-en.js, dati/prodotti-en.js e dati/griglia-en.js li rifa' il programma di traduzione (Custode 2027, "fuori dal sito", "traduzione inglese.zip"), che avvisa se manca una frase
+- Foto, stile e prezzi sono gli stessi per le due lingue: non ci sono copie
+- Nelle pagine inglesi dei libri e' gia' scelta la versione in inglese moderno, con la sua copertina
+- Da tradurre quando apre il negozio: email e avvisi del worker
 
 ## Negozio: tre collane e tre versioni (25/12/2026)
 - Collane: "Dai nostri originali" (carta che abbiamo noi), "Ritrovati sul web" (scansioni trovate online, per esempio Vicenza 1909), "Classici" (45 libri)
