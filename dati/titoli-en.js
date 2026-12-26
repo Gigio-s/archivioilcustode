@@ -1412,6 +1412,211 @@ const VOCI = {
  "musica": [],
  "documenti": [
   {
+   "id": "carte-di-un-soldato-di-sadowa",
+   "titolo": "The papers of a soldier of Sadowa",
+   "breve": "A soldier of Sadowa",
+   "anno": "1884-1902",
+   "testo": "A farmer from Bassano, a soldier of Austria in 1866, asks for his medal 36 years later.",
+   "immagine": "img/oggetti/soldato-di-sadowa-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/soldato-di-sadowa-ritaglio.webp",
+   "formaRitaglio": 0.831,
+   "azione": "Read the entry",
+   "link": "schede/carte-di-un-soldato-di-sadowa.html",
+   "altro": "img/oggetti/soldato-di-sadowa-retro.webp",
+   "ritaglioAltro": "img/oggetti/soldato-di-sadowa-ritaglio-retro.webp",
+   "tag": [
+    "military",
+    "austria-hungary",
+    "19th-century",
+    "bassano-del-grappa",
+    "vicenza",
+    "true-story"
+   ],
+   "cerca": "1884-1902 Tre documenti dello stesso soldato, nato a Bassano Carta stampata e carta scritta a mano R. ESERCITO ITALIANO, CONGEDO ASSOLUTO. ALL’IMPERIALE REGIO CONSOLATO AUSTRO UNGARICO IN VENEZIA. BESCHEINIGUNG, KRAKAU militare austria-ungheria ottocento storia-vera Le carte di un soldato di Sadowa Un soldato di Sadowa"
+  },
+  {
+   "id": "ordine-di-marcia-organizzazione-todt-1944",
+   "titolo": "Travel order of the Organisation Todt",
+   "breve": "Travel order, 1944",
+   "anno": "1944",
+   "testo": "5 August 1944: an Italian worker of the Todt goes home on leave.",
+   "immagine": "img/oggetti/ordine-di-marcia-1944-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/ordine-di-marcia-1944-ritaglio.webp",
+   "formaRitaglio": 1.026,
+   "azione": "Read the entry",
+   "link": "schede/ordine-di-marcia-organizzazione-todt-1944.html",
+   "altro": "img/oggetti/ordine-di-marcia-1944-retro.webp",
+   "ritaglioAltro": "img/oggetti/ordine-di-marcia-1944-ritaglio-retro.webp",
+   "tag": [
+    "second-world-war",
+    "military",
+    "true-story"
+   ],
+   "cerca": "5 agosto 1944 Marschbefehl: permesso di viaggio di un lavoratore italiano Carta sottile battuta a macchina, timbro viola MARSCHBEFEHL. O.T. SONDEREINHEIT 1. BAULEITUNG 5. DATUM: 5. 8. 44. TIMBRO: ORGANISATION TODT 956 seconda-guerra militare storia-vera Ordine di marcia dell’Organizzazione Todt Ordine di marcia, 1944"
+  },
+  {
+   "id": "cartella-tombola-vicenza-1933",
+   "titolo": "Tombola card from Vicenza",
+   "breve": "Vicenza tombola",
+   "anno": "1933",
+   "testo": "The tombola of 8 September 1933 in Piazza dei Signori, with three numbers marked in pencil.",
+   "immagine": "img/oggetti/cartella-tombola-1933-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/cartella-tombola-1933-ritaglio.webp",
+   "formaRitaglio": 3.291,
+   "azione": "Read the entry",
+   "link": "schede/cartella-tombola-vicenza-1933.html",
+   "altro": "img/oggetti/cartella-tombola-1933-retro.webp",
+   "ritaglioAltro": "img/oggetti/cartella-tombola-1933-ritaglio-retro.webp",
+   "tag": [
+    "fascism",
+    "vicenza",
+    "1930s",
+    "paper"
+   ],
+   "cerca": "8 settembre 1933 Cartella da gioco, registro 30, numero 9 Carta stampata ENTE OPERE ASSISTENZIALI DEL P.N.F. VICENZA. TOMBOLA DA ESTRARSI IN VICENZA NELLA PIAZZA DEI SIGNORI IL GIORNO 8 SETTEMBRE 1933-XI. PREZZO L. 1 fascismo anni-trenta carta Cartella della tombola di Vicenza Tombola di Vicenza"
+  },
+  {
+   "id": "fotografie-milizia-universitaria-1927-1929",
+   "titolo": "Photographs of a student in uniform",
+   "breve": "A student in uniform",
+   "anno": "1927-1929",
+   "testo": "St Peter’s, the Colosseum and a crowded stadium: the photographs of a student in the fascist militia.",
+   "immagine": "img/oggetti/foto-milizia-universitaria-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/foto-milizia-universitaria-ritaglio.webp",
+   "formaRitaglio": 0.71,
+   "azione": "Read the entry",
+   "link": "schede/fotografie-milizia-universitaria-1927-1929.html",
+   "altro": "img/oggetti/foto-milizia-universitaria-retro.webp",
+   "ritaglioAltro": "img/oggetti/foto-milizia-universitaria-ritaglio-retro.webp",
+   "formaGiro": 1.402,
+   "tag": [
+    "fascism",
+    "military",
+    "photography",
+    "portrait",
+    "florence",
+    "1920s",
+    "true-story"
+   ],
+   "cerca": "1927-1929 Gruppo di fotografie, con date scritte a mano Carta fotografica PIAZZA S. PIETRO. ROMA 19-23 APRILE 1929.VII. MILIZIA UNIVERSITARIA FIORENTINA fascismo militare fotografia ritratto firenze anni-venti storia-vera Fotografie di uno studente in divisa Uno studente in divisa"
+  },
+  {
+   "id": "cartolina-coorte-universitaria-firenze-1927",
+   "titolo": "The university cohort in Piazza San Marco",
+   "breve": "University cohort",
+   "anno": "1927",
+   "testo": "Florentine students in uniform on 4 December 1927, reviewed with their rector.",
+   "immagine": "img/oggetti/cartolina-coorte-universitaria-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/cartolina-coorte-universitaria-ritaglio.webp",
+   "formaRitaglio": 1.562,
+   "azione": "Read the entry",
+   "link": "schede/cartolina-coorte-universitaria-firenze-1927.html",
+   "altro": "img/oggetti/cartolina-coorte-universitaria-retro.webp",
+   "ritaglioAltro": "img/oggetti/cartolina-coorte-universitaria-ritaglio-retro.webp",
+   "tag": [
+    "fascism",
+    "military",
+    "photography",
+    "postcard",
+    "florence",
+    "1920s"
+   ],
+   "cerca": "4 dicembre 1927 Cartolina fotografica, non spedita Carta fotografica «Rajar» 4 DICEMBRE 1927.VI. DOPO ESSERE STATI PASSATI IN RIVISTA. PIAZZA S. MARCO. COORTE UNIVERSITARIA, 1ª CENTURIA, 2° MANIPOLO, 1ª SQUADRA fascismo militare fotografia cartolina firenze anni-venti La coorte universitaria in piazza San Marco Coorte universitaria"
+  },
+  {
+   "id": "cartolina-fanfara-fascio-bassano-1927",
+   "titolo": "The band of the Bassano Fascio",
+   "breve": "Bassano band",
+   "anno": "1927",
+   "testo": "The band of the Bassano Fascio in 1927, sent to a student at a boarding school in Florence.",
+   "immagine": "img/oggetti/cartolina-fanfara-bassano-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/cartolina-fanfara-bassano-ritaglio.webp",
+   "formaRitaglio": 1.503,
+   "azione": "Read the entry",
+   "link": "schede/cartolina-fanfara-fascio-bassano-1927.html",
+   "altro": "img/oggetti/cartolina-fanfara-bassano-retro.webp",
+   "ritaglioAltro": "img/oggetti/cartolina-fanfara-bassano-ritaglio-retro.webp",
+   "tag": [
+    "fascism",
+    "photography",
+    "postcard",
+    "bassano-del-grappa",
+    "musical",
+    "1920s"
+   ],
+   "cerca": "1° aprile 1927 Cartolina fotografica viaggiata, da Bassano a Firenze Carta fotografica FANFARA DEL FASCIO DI BASSANO. BASSANO 1 APRILE 1927. TIMBRO: BASSANO, VICENZA fascismo fotografia cartolina musicale anni-venti La fanfara del Fascio di Bassano Fanfara di Bassano"
+  },
+  {
+   "id": "tovagliolo-rifugio-pradidali",
+   "titolo": "Napkin from the Rifugio Pradidali",
+   "breve": "Rifugio Pradidali",
+   "anno": "1930s",
+   "testo": "A paper napkin from a mountain hut in the Pale di San Martino, never used.",
+   "immagine": "img/oggetti/tovagliolo-pradidali-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/tovagliolo-pradidali-ritaglio.webp",
+   "formaRitaglio": 1.006,
+   "azione": "Read the entry",
+   "link": "schede/tovagliolo-rifugio-pradidali.html",
+   "tag": [
+    "mountain",
+    "paper",
+    "trento",
+    "1930s"
+   ],
+   "cerca": "Dopo il 1924, forse anni Trenta. È un’ipotesi Tovagliolo di carta con stampa blu Carta crespa RIFUGIO PRADIDALI, PRIMIERO montagna carta anni-trenta Tovagliolo del Rifugio Pradidali"
+  },
+  {
+   "id": "figurina-storia-romana-unica-1932",
+   "titolo": "“Roman History” card sent from a summit",
+   "breve": "Card from the Vezzana",
+   "anno": "1932",
+   "testo": "A chocolate card that became the souvenir of a Dolomite summit.",
+   "immagine": "img/oggetti/figurina-storia-romana-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/figurina-storia-romana-ritaglio.webp",
+   "formaRitaglio": 1.347,
+   "azione": "Read the entry",
+   "link": "schede/figurina-storia-romana-unica-1932.html",
+   "altro": "img/oggetti/figurina-storia-romana-retro.webp",
+   "ritaglioAltro": "img/oggetti/figurina-storia-romana-ritaglio-retro.webp",
+   "tag": [
+    "mountain",
+    "advertising",
+    "turin",
+    "1930s"
+   ],
+   "cerca": "16 agosto 1932 Figurina pubblicitaria numero 35 Cartoncino STORIA ROMANA ANTICA, LE CELEBRI CENTO INCISIONI DI BARTOLOMEO PINELLI (1781-1835). N. 35. UNICA TORINO. A MANO: DALLA CIMA VEZZANA, 16 AGOSTO 1932 montagna pubblicita torino anni-trenta Figurina «Storia romana» spedita da una vetta Figurina dalla Vezzana"
+  },
+  {
+   "id": "ritratto-balilla-1933",
+   "titolo": "Portrait of a Balilla",
+   "breve": "Portrait of a Balilla",
+   "anno": "1933",
+   "testo": "A boy in Balilla uniform, photographed in a studio on 25 May 1933.",
+   "immagine": "img/oggetti/ritratto-balilla-1933-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/ritratto-balilla-1933-ritaglio.webp",
+   "formaRitaglio": 0.735,
+   "azione": "Read the entry",
+   "link": "schede/ritratto-balilla-1933.html",
+   "altro": "img/oggetti/ritratto-balilla-1933-retro.webp",
+   "ritaglioAltro": "img/oggetti/ritratto-balilla-1933-ritaglio-retro.webp",
+   "tag": [
+    "fascism",
+    "photography",
+    "portrait",
+    "1930s"
+   ],
+   "cerca": "25 maggio 1933 Fotografia di un ragazzo in divisa, 6 x 9 centimetri Carta fotografica con il bordo dentellato A MATITA: TUO BACIANDOTI, 25-5-33 fascismo fotografia ritratto anni-trenta Ritratto di un Balilla Ritratto di un Balilla"
+  },
+  {
    "id": "album-autografi-lirica-barcellona",
    "titolo": "Opera autograph album",
    "breve": "Opera autographs",
@@ -1610,6 +1815,25 @@ const VOCI = {
    "cerca": "1919-1923 Gettone di necessità con francobollo da 10 centesimi Alluminio e carta GOMME PIRELLI MILANO. CAVI, CONDUTTORI, TACCHI, IMPERMEABILI. BREV. SOLARI, PELLICO 8 MILANO gettone francobollo pubblicita milano Gettone francobollo Pirelli Gettone Pirelli"
   },
   {
+   "id": "chiudilettera-universita-di-padova-1922",
+   "titolo": "Seal label of the University of Padua",
+   "breve": "University of Padua, 1922",
+   "anno": "1922",
+   "testo": "The seal label of a Padua bookshop for the University’s seven hundred years.",
+   "immagine": "img/oggetti/chiudilettera-padova-1922-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/chiudilettera-padova-1922-ritaglio.webp",
+   "formaRitaglio": 1.163,
+   "azione": "Read the entry",
+   "link": "schede/chiudilettera-universita-di-padova-1922.html",
+   "tag": [
+    "paper",
+    "1920s"
+   ],
+   "cerca": "1922 Chiudilettera pubblicitaria incollato su una busta Carta dentellata su busta azzurra VII° CENTENARIO DELLA UNIVERSITÀ DI PADOVA. MCCXXII - MCMXXII. LIBRERIA ANGELO DRAGHI DI G.B. RANDI & F° carta anni-venti Chiudilettera dell’Università di Padova Università di Padova, 1922",
+   "altro": "img/oggetti/chiudilettera-padova-1922-vignetta.webp"
+  },
+  {
    "id": "cartolina-certosa-di-firenze-1941",
    "titolo": "Postcard of the Florence Charterhouse",
    "breve": "Florence Charterhouse",
@@ -1676,6 +1900,30 @@ const VOCI = {
     "pieros-postcards"
    ],
    "cerca": "9 novembre 1932 Cartolina viaggiata, da Firenze a Nove di Bassano Cartoncino con bordo dentellato FIRENZE - VEDUTA DELLA PIAZZA E CHIESA DI S. CROCE cartolina firenze francobollo anni-trenta cartoline-di-piero Cartolina di Piazza Santa Croce"
+  },
+  {
+   "id": "cartolina-putti-in-avorio-1933",
+   "titolo": "Postcard with the ivory putti",
+   "breve": "Ivory putti",
+   "anno": "1933",
+   "testo": "Piero’s only postcard with any words: have a good journey, best wishes and sorry.",
+   "immagine": "img/oggetti/cartolina-putti-avorio-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/cartolina-putti-avorio-ritaglio.webp",
+   "formaRitaglio": 1.534,
+   "azione": "Read the entry",
+   "link": "schede/cartolina-putti-in-avorio-1933.html",
+   "altro": "img/oggetti/cartolina-putti-avorio-retro.webp",
+   "ritaglioAltro": "img/oggetti/cartolina-putti-avorio-ritaglio-retro.webp",
+   "tag": [
+    "postcard",
+    "pieros-postcards",
+    "florence",
+    "stamp",
+    "1930s",
+    "bassano-del-grappa"
+   ],
+   "cerca": "24 luglio 1933 Cartolina viaggiata, da Bassano a Nove di Bassano Carta fotografica FIRENZE - MUSEO NAZIONALE - PUTTI IN AVORIO. 543 cartolina cartoline-di-piero firenze francobollo anni-trenta Cartolina con i putti in avorio Putti in avorio"
   },
   {
    "id": "cartolina-il-bacio-di-hayez-1933",
