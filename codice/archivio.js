@@ -35,7 +35,8 @@
     b.addEventListener("click", () => { tag = tag === t ? "" : t; filtra(); });
     return b;
   }
-  elenco.append(...Object.keys(quanti).filter(t => quanti[t] > 2).sort((a, b) => quanti[b] - quanti[a] || a.localeCompare(b)).slice(0, 14).map(bottone));
+  const primi = [L("fascismo", "fascism"), "mussolini"].filter(t => quanti[t]); // i piu' cercati stanno sempre davanti
+  elenco.append(...primi.map(bottone), ...Object.keys(quanti).filter(t => quanti[t] > 2 && !primi.includes(t)).sort((a, b) => quanti[b] - quanti[a] || a.localeCompare(b)).slice(0, 12).map(bottone));
 
   function filtra(inizio) {
     const parole = liscia(campo.value).split(" ").filter(p => p && p !== "#"), attivo = !!(tag || parole.length);

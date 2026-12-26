@@ -1412,6 +1412,31 @@ const VOCI = {
  "musica": [],
  "documenti": [
   {
+   "id": "mussolini-libro-e-moschetto-roma-1929",
+   "titolo": "Mussolini at the Stadium, “Libro e moschetto”",
+   "breve": "Mussolini at the Stadium",
+   "anno": "1929",
+   "testo": "The platform at the Rome stadium seen from the crowd, on the day of the “Libro e moschetto” (“Book and musket”) speech.",
+   "immagine": "img/oggetti/foto-mussolini-stadio-1929-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/foto-mussolini-stadio-1929-ritaglio.webp",
+   "formaRitaglio": 0.733,
+   "azione": "Read the entry",
+   "link": "schede/mussolini-libro-e-moschetto-roma-1929.html",
+   "altro": "img/oggetti/foto-mussolini-stadio-1929-retro.webp",
+   "ritaglioAltro": "img/oggetti/foto-mussolini-stadio-1929-ritaglio-retro.webp",
+   "formaGiro": 1.409,
+   "tag": [
+    "mussolini",
+    "fascism",
+    "photography",
+    "rome",
+    "1920s",
+    "true-story"
+   ],
+   "cerca": "24 maggio 1929 Fotografia amatoriale, con una scritta a mano sul retro Carta fotografica IL DUCE PARLA AI GOLIARDI ALLO STADIO. ROMA, MAGGIO 1929.VII fascismo fotografia roma anni-venti storia-vera Mussolini allo Stadio, «Libro e moschetto» Mussolini allo Stadio"
+  },
+  {
    "id": "carte-di-un-soldato-di-sadowa",
    "titolo": "The papers of a soldier of Sadowa",
    "breve": "A soldier of Sadowa",
@@ -1434,6 +1459,46 @@ const VOCI = {
     "true-story"
    ],
    "cerca": "1884-1902 Tre documenti dello stesso soldato, nato a Bassano Carta stampata e carta scritta a mano R. ESERCITO ITALIANO, CONGEDO ASSOLUTO. ALL’IMPERIALE REGIO CONSOLATO AUSTRO UNGARICO IN VENEZIA. BESCHEINIGUNG, KRAKAU militare austria-ungheria ottocento storia-vera Le carte di un soldato di Sadowa Un soldato di Sadowa"
+  },
+  {
+   "id": "carte-di-un-soldato-di-sadowa-congedo",
+   "titolo": "Discharge certificate, Vicenza 1884",
+   "breve": "Congedo, 1884",
+   "anno": "1884",
+   "testo": "The discharge of a farmer from Bassano, signed by the Vicenza military district.",
+   "immagine": "img/oggetti/soldato-di-sadowa-congedo.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/soldato-di-sadowa-congedo-ritaglio.webp",
+   "formaRitaglio": 0.792,
+   "azione": "See the photo",
+   "link": "schede/carte-di-un-soldato-di-sadowa.html#foto-congedo",
+   "tag": [
+    "military",
+    "document",
+    "vicenza",
+    "bassano-del-grappa",
+    "19th-century"
+   ],
+   "cerca": "Il congedo italiano, Vicenza, 10 febbraio 1884 militare documento ottocento Congedo assoluto, Vicenza 1884"
+  },
+  {
+   "id": "carte-di-un-soldato-di-sadowa-attestato",
+   "titolo": "Medal certificate, Kraków 1902",
+   "breve": "Certificate, Kraków 1902",
+   "anno": "1902",
+   "testo": "Kraków answers the old soldier: the jubilee medal is his by right.",
+   "immagine": "img/oggetti/soldato-di-sadowa-attestato.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/soldato-di-sadowa-attestato-ritaglio.webp",
+   "formaRitaglio": 0.715,
+   "azione": "See the photo",
+   "link": "schede/carte-di-un-soldato-di-sadowa.html#foto-attestato",
+   "tag": [
+    "military",
+    "document",
+    "austria-hungary"
+   ],
+   "cerca": "L’attestato della medaglia, Cracovia, 28 marzo 1902 militare documento austria-ungheria Attestato della medaglia, Cracovia 1902 Attestato, Cracovia 1902"
   },
   {
    "id": "ordine-di-marcia-organizzazione-todt-1944",
@@ -1503,6 +1568,70 @@ const VOCI = {
     "true-story"
    ],
    "cerca": "1927-1929 Gruppo di fotografie, con date scritte a mano Carta fotografica PIAZZA S. PIETRO. ROMA 19-23 APRILE 1929.VII. MILIZIA UNIVERSITARIA FIORENTINA fascismo militare fotografia ritratto firenze anni-venti storia-vera Fotografie di uno studente in divisa Uno studente in divisa"
+  },
+  {
+   "id": "fotografie-milizia-universitaria-1927-1929-colosseo",
+   "titolo": "Two student militiamen at the Colosseum",
+   "breve": "At the Colosseum in uniform",
+   "anno": "1929",
+   "testo": "Two young men in uniform inside the Colosseum, with a cross behind them.",
+   "immagine": "img/oggetti/foto-milizia-universitaria-colosseo.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/foto-milizia-universitaria-colosseo-ritaglio.webp",
+   "formaRitaglio": 1.278,
+   "azione": "See the photo",
+   "link": "schede/fotografie-milizia-universitaria-1927-1929.html#foto-colosseo",
+   "tag": [
+    "fascism",
+    "military",
+    "photography",
+    "rome",
+    "1920s"
+   ],
+   "cerca": "Dentro il Colosseo fascismo militare fotografia roma anni-venti Due militi universitari al Colosseo Al Colosseo in divisa"
+  },
+  {
+   "id": "fotografie-milizia-universitaria-1927-1929-rivista",
+   "titolo": "After the review in Piazza della Signoria",
+   "breve": "Dopo la rivista, 1927",
+   "anno": "1927",
+   "testo": "A student in uniform on 30 October 1927, after the review in Florence.",
+   "immagine": "img/oggetti/foto-milizia-universitaria-rivista.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/foto-milizia-universitaria-rivista-ritaglio.webp",
+   "formaRitaglio": 0.631,
+   "azione": "See the photo",
+   "link": "schede/fotografie-milizia-universitaria-1927-1929.html#foto-rivista",
+   "tag": [
+    "fascism",
+    "military",
+    "photography",
+    "portrait",
+    "florence",
+    "1920s"
+   ],
+   "cerca": "30 ottobre 1927, «dopo la rivista in piazza Signoria» fascismo militare fotografia ritratto firenze anni-venti Dopo la rivista in piazza della Signoria"
+  },
+  {
+   "id": "fotografie-milizia-universitaria-1927-1929-settembre",
+   "titolo": "A student in uniform, September 1928",
+   "breve": "September 1928",
+   "anno": "1928",
+   "testo": "A sepia photograph: the uniform, a house, the ivy.",
+   "immagine": "img/oggetti/foto-milizia-universitaria-settembre.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/foto-milizia-universitaria-settembre-ritaglio.webp",
+   "formaRitaglio": 0.723,
+   "azione": "See the photo",
+   "link": "schede/fotografie-milizia-universitaria-1927-1929.html#foto-settembre",
+   "tag": [
+    "fascism",
+    "military",
+    "photography",
+    "portrait",
+    "1920s"
+   ],
+   "cerca": "Settembre 1928 fascismo militare fotografia ritratto anni-venti Uno studente in divisa, settembre 1928 Settembre 1928"
   },
   {
    "id": "cartolina-coorte-universitaria-firenze-1927",
@@ -1635,6 +1764,60 @@ const VOCI = {
     "1950s"
    ],
    "cerca": "1956-1958 Album con le firme di cantanti, direttori e ballerini Pelle, carta con taglio dorato Autografos, sulla copertina autografi lirica barcellona anni-cinquanta Album di autografi della lirica Autografi della lirica"
+  },
+  {
+   "id": "album-autografi-lirica-barcellona-tebaldi",
+   "titolo": "Autographs of Renata Tebaldi and Victoria de los Ángeles",
+   "breve": "Tebaldi and de los Ángeles",
+   "anno": "1956-1958",
+   "testo": "Two sopranos on the same page, in an album from Barcelona.",
+   "immagine": "img/oggetti/album-autografi-lirica-tebaldi.webp",
+   "forma": 0.75,
+   "azione": "See the photo",
+   "link": "schede/album-autografi-lirica-barcellona.html#foto-tebaldi",
+   "tag": [
+    "autographs",
+    "opera",
+    "barcelona",
+    "1950s"
+   ],
+   "cerca": "Renata Tebaldi e Victoria de los Ángeles autografi lirica barcellona anni-cinquanta Autografi di Renata Tebaldi e Victoria de los Ángeles Tebaldi e de los Ángeles"
+  },
+  {
+   "id": "album-autografi-lirica-barcellona-olivero",
+   "titolo": "Autographs of Magda Olivero, Ornella Rovers and Gianni Raimondi",
+   "breve": "Olivero, Rovers, Raimondi",
+   "anno": "1956-1958",
+   "testo": "Three signatures collected at the Barcelona opera house.",
+   "immagine": "img/oggetti/album-autografi-lirica-olivero.webp",
+   "forma": 0.75,
+   "azione": "See the photo",
+   "link": "schede/album-autografi-lirica-barcellona.html#foto-olivero",
+   "tag": [
+    "autographs",
+    "opera",
+    "barcelona",
+    "1950s"
+   ],
+   "cerca": "Magda Olivero, Ornella Rovers e Gianni Raimondi autografi lirica barcellona anni-cinquanta Autografi di Magda Olivero, Ornella Rovers e Gianni Raimondi"
+  },
+  {
+   "id": "album-autografi-lirica-barcellona-cillario",
+   "titolo": "Autograph of Carlo Felice Cillario",
+   "breve": "Carlo Felice Cillario",
+   "anno": "1956-1958",
+   "testo": "A conductor’s signature and, probably, that of José Iturbi.",
+   "immagine": "img/oggetti/album-autografi-lirica-cillario.webp",
+   "forma": 0.75,
+   "azione": "See the photo",
+   "link": "schede/album-autografi-lirica-barcellona.html#foto-cillario",
+   "tag": [
+    "autographs",
+    "opera",
+    "barcelona",
+    "1950s"
+   ],
+   "cerca": "Carlo Felice Cillario e, probabilmente, José Iturbi autografi lirica barcellona anni-cinquanta Autografo di Carlo Felice Cillario"
   },
   {
    "id": "ritratto-di-bambina-bignotto-caponero",
@@ -1851,9 +2034,11 @@ const VOCI = {
     "postcard",
     "florence",
     "stamp",
-    "second-world-war"
+    "second-world-war",
+    "mussolini",
+    "fascism"
    ],
-   "cerca": "29 giugno 1941 Cartolina viaggiata, da Firenze a Vicenza Cartoncino con bordo dentellato CERTOSA (FIRENZE), PANORAMA DEL CONVENTO. EDIZ. Z.B.F. Timbro: VISITATE L’ITALIA cartolina firenze francobollo seconda-guerra Cartolina della Certosa di Firenze Certosa di Firenze"
+   "cerca": "29 giugno 1941 Cartolina viaggiata, da Firenze a Vicenza Cartoncino con bordo dentellato CERTOSA (FIRENZE), PANORAMA DEL CONVENTO. EDIZ. Z.B.F. Timbro: VISITATE L’ITALIA cartolina firenze francobollo seconda-guerra fascismo Cartolina della Certosa di Firenze Certosa di Firenze"
   },
   {
    "id": "cartolina-firenze-santa-maria-novella-1932",

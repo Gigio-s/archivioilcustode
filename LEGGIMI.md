@@ -73,3 +73,9 @@ Sul sito e' scritto in prima pagina, nel negozio, in fondo a ogni pagina e in Co
 - Contatto diretto: email o WhatsApp, solo quando lo inseriamo
 - Acquisto (negozio spento): PayPal, Cloudflare, Resend
 - Statistiche, solo con il consenso: Microsoft, Google
+
+## Lente e foto dentro le schede (26/12/2026)
+- Tutte le foto delle schede degli oggetti si toccano e si aprono grandi: codice/ingrandisci.js, lo carica sito.js solo dove serve
+- Versione piu' definita (2400x3200): stesso nome del file in img/oggetti, dentro img/grandi. Nella scheda l'immagine ha la parola data-grande. Anche li' nomi, firme e volti dei minori vanno coperti
+- Una foto che non ha una pagina sua puo' avere i tag e comparire in archivio: nella scheda la figura ha id="foto-nome" e la riga "etichette", in dati/titoli.js c'e' una voce con link "schede/pagina.html#foto-nome". Il link apre subito la foto
+- archivio/documenti.html: la sezione "rilievo" mette in evidenza i pezzi del Ventennio, sempre con la frase di contesto. In archivio i tag fascismo e mussolini stanno per primi (codice/archivio.js)

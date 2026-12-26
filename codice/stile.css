@@ -489,3 +489,40 @@ main>.apri-pagina:first-child,main>.testo:first-child,main>.persona:first-child{
 .primo-film{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(20px,5vw,80px);align-items:end;margin-top:clamp(36px,5vw,80px)}
 .primo-film>span>*{display:block}.primo-film strong{font-size:clamp(30px,3.6vw,56px);font-weight:600;letter-spacing:-.035em;line-height:1;margin:8px 0 12px}.primo-film>span>span{font-size:18px;color:#dfe2dc}
 @media(max-width:680px){.canale-testa,.primo-film{grid-template-columns:1fr}.fotogrammi{grid-template-columns:1fr 1fr;row-gap:24px}}
+
+/* fotografie delle schede: si toccano e si aprono nella lente (codice/ingrandisci.js) */
+.vetro{display:block;position:relative;cursor:zoom-in}
+.oggetto figure .vetro{max-width:560px}
+.vetro::after{content:"+";position:absolute;right:12px;top:12px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:rgb(251 251 248/.92);color:var(--inchiostro);font-size:26px;font-weight:400;line-height:1;padding-bottom:3px;pointer-events:none}
+.foto-oggetto figure{scroll-margin-top:70px}
+.foto-oggetto .etichette{margin-top:4px}.foto-oggetto .etichette a{line-height:36px;font-size:15px;margin-right:6px}
+.ferma{overflow:hidden}
+.lente{position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--inchiostro);color:var(--bianco);overflow:hidden}
+.lente[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+.lente::backdrop{background:var(--inchiostro)}
+.lente :focus-visible{outline-color:var(--bianco)}
+.lente-campo{position:relative;display:grid;place-items:center;overflow:hidden;touch-action:none;cursor:zoom-in;min-height:0}
+.lente-campo.vicino{cursor:grab}.lente-campo.vicino:active{cursor:grabbing}
+.lente-campo img{max-width:100%;max-height:100dvh;height:auto;width:auto;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;will-change:transform}
+.lente-campo img.dolce{transition:transform .22s ease-out}
+.lente button{min-width:44px;min-height:44px;background:rgb(27 29 31/.72);color:var(--bianco);border-radius:22px;padding:0 14px;font-size:20px;line-height:1}
+.lente button:disabled{opacity:.4;cursor:default}
+.lente .lente-chiudi{position:absolute;right:12px;top:12px;font-size:16px}
+.lente-conta{position:absolute;left:16px;top:12px;line-height:44px;font-size:15px;font-variant-numeric:tabular-nums;background:rgb(27 29 31/.72);border-radius:22px;padding:0 14px;margin-left:-4px}
+.lente-prima,.lente-dopo{position:absolute;top:50%;margin-top:-22px}.lente-prima{left:12px}.lente-dopo{right:12px}
+.lente-campo.vicino~:is(.lente-prima,.lente-dopo){display:none} /* con lo zoom le frecce coprirebbero la foto */
+.lente-piede{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 12px max(10px,env(safe-area-inset-bottom)) 16px;font-size:16px;line-height:1.3}
+.lente .etichette{display:flex;flex-wrap:wrap;gap:0 14px;font-size:15px}.lente .etichette[hidden]{display:none}.lente .etichette a{line-height:36px;text-decoration:underline;text-underline-offset:.2em}
+.lente-zoom{flex:none;display:flex;gap:6px}.lente-zoom button{border:1px solid rgb(251 251 248/.4);font-size:24px}
+@media(prefers-reduced-motion:reduce){.lente-campo img.dolce{transition:none}}
+
+/* categoria Documenti: i pezzi del Ventennio in evidenza */
+.rilievo{padding:var(--aria) var(--lato) 0}
+.rilievo header{display:grid;gap:14px;margin-bottom:clamp(22px,3vw,44px)}
+.rilievo header p{font-size:19px;max-width:46ch}.rilievo header a{text-decoration:underline;text-underline-offset:.2em;line-height:44px;justify-self:start}
+.rilievo ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2vw,30px) clamp(12px,1.6vw,24px)}
+.rilievo li:first-child{grid-area:span 2/span 2}
+.rilievo li a{display:block}.rilievo img{width:100%;height:auto}
+.rilievo strong{display:block;margin-top:10px;font-weight:600;line-height:1.2}.rilievo small{font-size:15px;color:var(--grigio)}
+.rilievo li:first-child strong{font-size:clamp(22px,2.2vw,34px);letter-spacing:-.03em}
+@media(max-width:900px){.rilievo ul{grid-template-columns:1fr 1fr}}

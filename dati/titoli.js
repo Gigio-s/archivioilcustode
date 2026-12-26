@@ -1389,6 +1389,31 @@ const VOCI = {
  "musica": [],
  "documenti": [
   {
+   "id": "mussolini-libro-e-moschetto-roma-1929",
+   "titolo": "Mussolini allo Stadio, «Libro e moschetto»",
+   "breve": "Mussolini allo Stadio",
+   "anno": "1929",
+   "testo": "Il palco dello Stadio di Roma visto dalla folla, il giorno del discorso «Libro e moschetto».",
+   "immagine": "img/oggetti/foto-mussolini-stadio-1929-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/foto-mussolini-stadio-1929-ritaglio.webp",
+   "formaRitaglio": 0.733,
+   "azione": "Leggi la scheda",
+   "link": "schede/mussolini-libro-e-moschetto-roma-1929.html",
+   "altro": "img/oggetti/foto-mussolini-stadio-1929-retro.webp",
+   "ritaglioAltro": "img/oggetti/foto-mussolini-stadio-1929-ritaglio-retro.webp",
+   "formaGiro": 1.409,
+   "tag": [
+    "mussolini",
+    "fascismo",
+    "fotografia",
+    "roma",
+    "anni-venti",
+    "storia-vera"
+   ],
+   "cerca": "24 maggio 1929 Fotografia amatoriale, con una scritta a mano sul retro Carta fotografica IL DUCE PARLA AI GOLIARDI ALLO STADIO. ROMA, MAGGIO 1929.VII"
+  },
+  {
    "id": "carte-di-un-soldato-di-sadowa",
    "titolo": "Le carte di un soldato di Sadowa",
    "breve": "Un soldato di Sadowa",
@@ -1411,6 +1436,46 @@ const VOCI = {
     "storia-vera"
    ],
    "cerca": "1884-1902 Tre documenti dello stesso soldato, nato a Bassano Carta stampata e carta scritta a mano R. ESERCITO ITALIANO, CONGEDO ASSOLUTO. ALL’IMPERIALE REGIO CONSOLATO AUSTRO UNGARICO IN VENEZIA. BESCHEINIGUNG, KRAKAU"
+  },
+  {
+   "id": "carte-di-un-soldato-di-sadowa-congedo",
+   "titolo": "Congedo assoluto, Vicenza 1884",
+   "breve": "Congedo, 1884",
+   "anno": "1884",
+   "testo": "Il congedo di un contadino di Bassano, firmato dal Distretto militare di Vicenza.",
+   "immagine": "img/oggetti/soldato-di-sadowa-congedo.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/soldato-di-sadowa-congedo-ritaglio.webp",
+   "formaRitaglio": 0.792,
+   "azione": "Guarda la foto",
+   "link": "schede/carte-di-un-soldato-di-sadowa.html#foto-congedo",
+   "tag": [
+    "militare",
+    "documento",
+    "vicenza",
+    "bassano-del-grappa",
+    "ottocento"
+   ],
+   "cerca": "Il congedo italiano, Vicenza, 10 febbraio 1884"
+  },
+  {
+   "id": "carte-di-un-soldato-di-sadowa-attestato",
+   "titolo": "Attestato della medaglia, Cracovia 1902",
+   "breve": "Attestato, Cracovia 1902",
+   "anno": "1902",
+   "testo": "Da Cracovia rispondono al vecchio soldato: la medaglia del giubileo gli spetta.",
+   "immagine": "img/oggetti/soldato-di-sadowa-attestato.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/soldato-di-sadowa-attestato-ritaglio.webp",
+   "formaRitaglio": 0.715,
+   "azione": "Guarda la foto",
+   "link": "schede/carte-di-un-soldato-di-sadowa.html#foto-attestato",
+   "tag": [
+    "militare",
+    "documento",
+    "austria-ungheria"
+   ],
+   "cerca": "L’attestato della medaglia, Cracovia, 28 marzo 1902"
   },
   {
    "id": "ordine-di-marcia-organizzazione-todt-1944",
@@ -1480,6 +1545,70 @@ const VOCI = {
     "storia-vera"
    ],
    "cerca": "1927-1929 Gruppo di fotografie, con date scritte a mano Carta fotografica PIAZZA S. PIETRO. ROMA 19-23 APRILE 1929.VII. MILIZIA UNIVERSITARIA FIORENTINA"
+  },
+  {
+   "id": "fotografie-milizia-universitaria-1927-1929-colosseo",
+   "titolo": "Due militi universitari al Colosseo",
+   "breve": "Al Colosseo in divisa",
+   "anno": "1929",
+   "testo": "Due giovani in divisa dentro il Colosseo, con una croce alle spalle.",
+   "immagine": "img/oggetti/foto-milizia-universitaria-colosseo.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/foto-milizia-universitaria-colosseo-ritaglio.webp",
+   "formaRitaglio": 1.278,
+   "azione": "Guarda la foto",
+   "link": "schede/fotografie-milizia-universitaria-1927-1929.html#foto-colosseo",
+   "tag": [
+    "fascismo",
+    "militare",
+    "fotografia",
+    "roma",
+    "anni-venti"
+   ],
+   "cerca": "Dentro il Colosseo"
+  },
+  {
+   "id": "fotografie-milizia-universitaria-1927-1929-rivista",
+   "titolo": "Dopo la rivista in piazza della Signoria",
+   "breve": "Dopo la rivista, 1927",
+   "anno": "1927",
+   "testo": "Uno studente in divisa il 30 ottobre 1927, dopo la rivista a Firenze.",
+   "immagine": "img/oggetti/foto-milizia-universitaria-rivista.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/foto-milizia-universitaria-rivista-ritaglio.webp",
+   "formaRitaglio": 0.631,
+   "azione": "Guarda la foto",
+   "link": "schede/fotografie-milizia-universitaria-1927-1929.html#foto-rivista",
+   "tag": [
+    "fascismo",
+    "militare",
+    "fotografia",
+    "ritratto",
+    "firenze",
+    "anni-venti"
+   ],
+   "cerca": "30 ottobre 1927, «dopo la rivista in piazza Signoria»"
+  },
+  {
+   "id": "fotografie-milizia-universitaria-1927-1929-settembre",
+   "titolo": "Uno studente in divisa, settembre 1928",
+   "breve": "Settembre 1928",
+   "anno": "1928",
+   "testo": "Una foto color seppia: la divisa, una casa, l’edera.",
+   "immagine": "img/oggetti/foto-milizia-universitaria-settembre.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/foto-milizia-universitaria-settembre-ritaglio.webp",
+   "formaRitaglio": 0.723,
+   "azione": "Guarda la foto",
+   "link": "schede/fotografie-milizia-universitaria-1927-1929.html#foto-settembre",
+   "tag": [
+    "fascismo",
+    "militare",
+    "fotografia",
+    "ritratto",
+    "anni-venti"
+   ],
+   "cerca": "Settembre 1928"
   },
   {
    "id": "cartolina-coorte-universitaria-firenze-1927",
@@ -1612,6 +1741,60 @@ const VOCI = {
     "anni-cinquanta"
    ],
    "cerca": "1956-1958 Album con le firme di cantanti, direttori e ballerini Pelle, carta con taglio dorato Autografos, sulla copertina"
+  },
+  {
+   "id": "album-autografi-lirica-barcellona-tebaldi",
+   "titolo": "Autografi di Renata Tebaldi e Victoria de los Ángeles",
+   "breve": "Tebaldi e de los Ángeles",
+   "anno": "1956-1958",
+   "testo": "Due soprano sulla stessa pagina, in un album di Barcellona.",
+   "immagine": "img/oggetti/album-autografi-lirica-tebaldi.webp",
+   "forma": 0.75,
+   "azione": "Guarda la foto",
+   "link": "schede/album-autografi-lirica-barcellona.html#foto-tebaldi",
+   "tag": [
+    "autografi",
+    "lirica",
+    "barcellona",
+    "anni-cinquanta"
+   ],
+   "cerca": "Renata Tebaldi e Victoria de los Ángeles"
+  },
+  {
+   "id": "album-autografi-lirica-barcellona-olivero",
+   "titolo": "Autografi di Magda Olivero, Ornella Rovers e Gianni Raimondi",
+   "breve": "Olivero, Rovers, Raimondi",
+   "anno": "1956-1958",
+   "testo": "Tre firme raccolte al teatro di Barcellona.",
+   "immagine": "img/oggetti/album-autografi-lirica-olivero.webp",
+   "forma": 0.75,
+   "azione": "Guarda la foto",
+   "link": "schede/album-autografi-lirica-barcellona.html#foto-olivero",
+   "tag": [
+    "autografi",
+    "lirica",
+    "barcellona",
+    "anni-cinquanta"
+   ],
+   "cerca": "Magda Olivero, Ornella Rovers e Gianni Raimondi"
+  },
+  {
+   "id": "album-autografi-lirica-barcellona-cillario",
+   "titolo": "Autografo di Carlo Felice Cillario",
+   "breve": "Carlo Felice Cillario",
+   "anno": "1956-1958",
+   "testo": "La firma di un direttore d’orchestra e, probabilmente, quella di José Iturbi.",
+   "immagine": "img/oggetti/album-autografi-lirica-cillario.webp",
+   "forma": 0.75,
+   "azione": "Guarda la foto",
+   "link": "schede/album-autografi-lirica-barcellona.html#foto-cillario",
+   "tag": [
+    "autografi",
+    "lirica",
+    "barcellona",
+    "anni-cinquanta"
+   ],
+   "cerca": "Carlo Felice Cillario e, probabilmente, José Iturbi"
   },
   {
    "id": "ritratto-di-bambina-bignotto-caponero",
@@ -1828,7 +2011,9 @@ const VOCI = {
     "cartolina",
     "firenze",
     "francobollo",
-    "seconda-guerra"
+    "seconda-guerra",
+    "mussolini",
+    "fascismo"
    ],
    "cerca": "29 giugno 1941 Cartolina viaggiata, da Firenze a Vicenza Cartoncino con bordo dentellato CERTOSA (FIRENZE), PANORAMA DEL CONVENTO. EDIZ. Z.B.F. Timbro: VISITATE L’ITALIA"
   },

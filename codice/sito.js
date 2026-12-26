@@ -61,3 +61,6 @@ document.querySelector(".torna a")?.addEventListener("click", e => {
   if (e.ctrlKey || e.metaKey || e.shiftKey || history.length < 2 || (location.protocol !== "file:" && !document.referrer.startsWith(location.origin + "/"))) return;
   e.preventDefault(); history.back();
 });
+
+// Lente per le fotografie delle schede
+if (document.querySelector(".oggetto figure img")) { const s = document.createElement("script"); s.src = RADICE + "codice/ingrandisci.js"; document.body.append(s); }
