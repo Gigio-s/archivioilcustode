@@ -1851,7 +1851,7 @@ const VOCI = {
     "firenze",
     "francobollo",
     "anni-trenta",
-    "cartoline-di-piero"
+    "nove-cartoline"
    ],
    "cerca": "29 ottobre 1932 Cartolina viaggiata, da Firenze a Nove di Bassano Cartoncino con bordo dentellato FIRENZE - VEDUTA DELLA PIAZZA S. MARIA NOVELLA"
   },
@@ -1874,7 +1874,7 @@ const VOCI = {
     "firenze",
     "francobollo",
     "anni-trenta",
-    "cartoline-di-piero"
+    "nove-cartoline"
    ],
    "cerca": "9 novembre 1932 Cartolina viaggiata, da Firenze a Nove di Bassano Cartoncino con bordo dentellato FIRENZE - VEDUTA DELLA PIAZZA E CHIESA DI S. CROCE"
   },
@@ -1883,7 +1883,7 @@ const VOCI = {
    "titolo": "Cartolina con i putti in avorio",
    "breve": "Putti in avorio",
    "anno": "1933",
-   "testo": "L’unica cartolina di Piero con delle parole: buon viaggio, auguri e scusa.",
+   "testo": "L’unica delle nove cartoline con delle parole: buon viaggio, auguri e scusa.",
    "immagine": "img/oggetti/cartolina-putti-avorio-fronte.webp",
    "forma": 0.75,
    "ritaglio": "img/oggetti/cartolina-putti-avorio-ritaglio.webp",
@@ -1894,7 +1894,7 @@ const VOCI = {
    "ritaglioAltro": "img/oggetti/cartolina-putti-avorio-ritaglio-retro.webp",
    "tag": [
     "cartolina",
-    "cartoline-di-piero",
+    "nove-cartoline",
     "firenze",
     "francobollo",
     "anni-trenta",
@@ -1922,7 +1922,7 @@ const VOCI = {
     "francobollo",
     "pittura",
     "anni-trenta",
-    "cartoline-di-piero"
+    "nove-cartoline"
    ],
    "cerca": "9 agosto 1933 Cartolina viaggiata, arrivata a Nove di Bassano Carta spessa con bordo irregolare IL BACIO (F. HAYEZ), LE BAISER. A. FUSETTI, EDITORE, MILANO. FOTOCALCOGRAFIA FUSETTI"
   },
@@ -1945,7 +1945,7 @@ const VOCI = {
     "cartolina",
     "francobollo",
     "anni-trenta",
-    "cartoline-di-piero"
+    "nove-cartoline"
    ],
    "cerca": "8 novembre 1932 Cartolina viaggiata, da Firenze a Nove di Bassano Carta spessa con bordo irregolare A. FUSETTI, EDITORE, MILANO 154 B. NEG. G. BELOTTI"
   },
@@ -1968,7 +1968,7 @@ const VOCI = {
     "trento",
     "francobollo",
     "anni-trenta",
-    "cartoline-di-piero"
+    "nove-cartoline"
    ],
    "cerca": "21 agosto 1932 Cartolina fotografica viaggiata, da Trento a Nove di Bassano Carta fotografica TRENTO - PIAZZA DANTE. ED. FOT. S. PERDOMI, TRENTO"
   },
@@ -1991,7 +1991,7 @@ const VOCI = {
     "francobollo",
     "pittura",
     "anni-trenta",
-    "cartoline-di-piero"
+    "nove-cartoline"
    ],
    "cerca": "7 gennaio 1933 Cartolina viaggiata, da Firenze a Nove di Bassano Cartoncino con cornice in rilievo SHIRLEY FOX R.I. AU REVOIR! AUF WIEDERSEHEN. DÉPOSÉ SERIES 4514. CARTE POSTALE, POSTKARTE"
   },
@@ -2014,7 +2014,7 @@ const VOCI = {
     "firenze",
     "francobollo",
     "anni-trenta",
-    "cartoline-di-piero"
+    "nove-cartoline"
    ],
    "cerca": "Ottobre 1932 Cartolina viaggiata, da Firenze a Nove di Bassano Cartoncino FIRENZE - LA CATTEDRALE VISTA DALLA CUPOLA DI S. LORENZO"
   },
@@ -2038,7 +2038,7 @@ const VOCI = {
     "firenze",
     "francobollo",
     "anni-trenta",
-    "cartoline-di-piero"
+    "nove-cartoline"
    ],
    "cerca": "Ottobre 1932 Cartolina viaggiata, da Firenze a Nove di Bassano Cartoncino FIRENZE - FACCIATA DELLA CATTEDRALE"
   }

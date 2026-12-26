@@ -1874,9 +1874,9 @@ const VOCI = {
     "florence",
     "stamp",
     "1930s",
-    "pieros-postcards"
+    "nine-postcards"
    ],
-   "cerca": "29 ottobre 1932 Cartolina viaggiata, da Firenze a Nove di Bassano Cartoncino con bordo dentellato FIRENZE - VEDUTA DELLA PIAZZA S. MARIA NOVELLA cartolina firenze francobollo anni-trenta cartoline-di-piero Cartolina di Piazza Santa Maria Novella"
+   "cerca": "29 ottobre 1932 Cartolina viaggiata, da Firenze a Nove di Bassano Cartoncino con bordo dentellato FIRENZE - VEDUTA DELLA PIAZZA S. MARIA NOVELLA cartolina firenze francobollo anni-trenta nove-cartoline Cartolina di Piazza Santa Maria Novella"
   },
   {
    "id": "cartolina-firenze-santa-croce-1932",
@@ -1897,16 +1897,16 @@ const VOCI = {
     "florence",
     "stamp",
     "1930s",
-    "pieros-postcards"
+    "nine-postcards"
    ],
-   "cerca": "9 novembre 1932 Cartolina viaggiata, da Firenze a Nove di Bassano Cartoncino con bordo dentellato FIRENZE - VEDUTA DELLA PIAZZA E CHIESA DI S. CROCE cartolina firenze francobollo anni-trenta cartoline-di-piero Cartolina di Piazza Santa Croce"
+   "cerca": "9 novembre 1932 Cartolina viaggiata, da Firenze a Nove di Bassano Cartoncino con bordo dentellato FIRENZE - VEDUTA DELLA PIAZZA E CHIESA DI S. CROCE cartolina firenze francobollo anni-trenta nove-cartoline Cartolina di Piazza Santa Croce"
   },
   {
    "id": "cartolina-putti-in-avorio-1933",
    "titolo": "Postcard with the ivory putti",
    "breve": "Ivory putti",
    "anno": "1933",
-   "testo": "Piero’s only postcard with any words: have a good journey, best wishes and sorry.",
+   "testo": "The only one of the nine postcards with any words: have a good journey, best wishes and sorry.",
    "immagine": "img/oggetti/cartolina-putti-avorio-fronte.webp",
    "forma": 0.75,
    "ritaglio": "img/oggetti/cartolina-putti-avorio-ritaglio.webp",
@@ -1917,13 +1917,13 @@ const VOCI = {
    "ritaglioAltro": "img/oggetti/cartolina-putti-avorio-ritaglio-retro.webp",
    "tag": [
     "postcard",
-    "pieros-postcards",
+    "nine-postcards",
     "florence",
     "stamp",
     "1930s",
     "bassano-del-grappa"
    ],
-   "cerca": "24 luglio 1933 Cartolina viaggiata, da Bassano a Nove di Bassano Carta fotografica FIRENZE - MUSEO NAZIONALE - PUTTI IN AVORIO. 543 cartolina cartoline-di-piero firenze francobollo anni-trenta Cartolina con i putti in avorio Putti in avorio"
+   "cerca": "24 luglio 1933 Cartolina viaggiata, da Bassano a Nove di Bassano Carta fotografica FIRENZE - MUSEO NAZIONALE - PUTTI IN AVORIO. 543 cartolina nove-cartoline firenze francobollo anni-trenta Cartolina con i putti in avorio Putti in avorio"
   },
   {
    "id": "cartolina-il-bacio-di-hayez-1933",
@@ -1945,9 +1945,9 @@ const VOCI = {
     "stamp",
     "painting",
     "1930s",
-    "pieros-postcards"
+    "nine-postcards"
    ],
-   "cerca": "9 agosto 1933 Cartolina viaggiata, arrivata a Nove di Bassano Carta spessa con bordo irregolare IL BACIO (F. HAYEZ), LE BAISER. A. FUSETTI, EDITORE, MILANO. FOTOCALCOGRAFIA FUSETTI cartolina francobollo pittura anni-trenta cartoline-di-piero Cartolina con «Il bacio» di Hayez Il bacio"
+   "cerca": "9 agosto 1933 Cartolina viaggiata, arrivata a Nove di Bassano Carta spessa con bordo irregolare IL BACIO (F. HAYEZ), LE BAISER. A. FUSETTI, EDITORE, MILANO. FOTOCALCOGRAFIA FUSETTI cartolina francobollo pittura anni-trenta nove-cartoline Cartolina con «Il bacio» di Hayez Il bacio"
   },
   {
    "id": "cartolina-alberi-sul-torrente-1932",
@@ -1968,9 +1968,9 @@ const VOCI = {
     "postcard",
     "stamp",
     "1930s",
-    "pieros-postcards"
+    "nine-postcards"
    ],
-   "cerca": "8 novembre 1932 Cartolina viaggiata, da Firenze a Nove di Bassano Carta spessa con bordo irregolare A. FUSETTI, EDITORE, MILANO 154 B. NEG. G. BELOTTI cartolina francobollo anni-trenta cartoline-di-piero Cartolina con gli alberi sul torrente Alberi sul torrente"
+   "cerca": "8 novembre 1932 Cartolina viaggiata, da Firenze a Nove di Bassano Carta spessa con bordo irregolare A. FUSETTI, EDITORE, MILANO 154 B. NEG. G. BELOTTI cartolina francobollo anni-trenta nove-cartoline Cartolina con gli alberi sul torrente Alberi sul torrente"
   },
   {
    "id": "cartolina-trento-piazza-dante-1932",
@@ -1991,9 +1991,9 @@ const VOCI = {
     "trento",
     "stamp",
     "1930s",
-    "pieros-postcards"
+    "nine-postcards"
    ],
-   "cerca": "21 agosto 1932 Cartolina fotografica viaggiata, da Trento a Nove di Bassano Carta fotografica TRENTO - PIAZZA DANTE. ED. FOT. S. PERDOMI, TRENTO cartolina francobollo anni-trenta cartoline-di-piero Cartolina di Trento, piazza Dante"
+   "cerca": "21 agosto 1932 Cartolina fotografica viaggiata, da Trento a Nove di Bassano Carta fotografica TRENTO - PIAZZA DANTE. ED. FOT. S. PERDOMI, TRENTO cartolina francobollo anni-trenta nove-cartoline Cartolina di Trento, piazza Dante"
   },
   {
    "id": "cartolina-au-revoir-1933",
@@ -2014,9 +2014,9 @@ const VOCI = {
     "stamp",
     "painting",
     "1930s",
-    "pieros-postcards"
+    "nine-postcards"
    ],
-   "cerca": "7 gennaio 1933 Cartolina viaggiata, da Firenze a Nove di Bassano Cartoncino con cornice in rilievo SHIRLEY FOX R.I. AU REVOIR! AUF WIEDERSEHEN. DÉPOSÉ SERIES 4514. CARTE POSTALE, POSTKARTE cartolina francobollo pittura anni-trenta cartoline-di-piero Cartolina «Au revoir»"
+   "cerca": "7 gennaio 1933 Cartolina viaggiata, da Firenze a Nove di Bassano Cartoncino con cornice in rilievo SHIRLEY FOX R.I. AU REVOIR! AUF WIEDERSEHEN. DÉPOSÉ SERIES 4514. CARTE POSTALE, POSTKARTE cartolina francobollo pittura anni-trenta nove-cartoline Cartolina «Au revoir»"
   },
   {
    "id": "cartolina-firenze-cattedrale-dalla-cupola-1932",
@@ -2037,9 +2037,9 @@ const VOCI = {
     "florence",
     "stamp",
     "1930s",
-    "pieros-postcards"
+    "nine-postcards"
    ],
-   "cerca": "Ottobre 1932 Cartolina viaggiata, da Firenze a Nove di Bassano Cartoncino FIRENZE - LA CATTEDRALE VISTA DALLA CUPOLA DI S. LORENZO cartolina firenze francobollo anni-trenta cartoline-di-piero Cartolina del Duomo di Firenze dall’alto Il Duomo dall’alto"
+   "cerca": "Ottobre 1932 Cartolina viaggiata, da Firenze a Nove di Bassano Cartoncino FIRENZE - LA CATTEDRALE VISTA DALLA CUPOLA DI S. LORENZO cartolina firenze francobollo anni-trenta nove-cartoline Cartolina del Duomo di Firenze dall’alto Il Duomo dall’alto"
   },
   {
    "id": "cartolina-firenze-facciata-cattedrale-1932",
@@ -2061,9 +2061,9 @@ const VOCI = {
     "florence",
     "stamp",
     "1930s",
-    "pieros-postcards"
+    "nine-postcards"
    ],
-   "cerca": "Ottobre 1932 Cartolina viaggiata, da Firenze a Nove di Bassano Cartoncino FIRENZE - FACCIATA DELLA CATTEDRALE cartolina firenze francobollo anni-trenta cartoline-di-piero Cartolina della facciata del Duomo La facciata del Duomo"
+   "cerca": "Ottobre 1932 Cartolina viaggiata, da Firenze a Nove di Bassano Cartoncino FIRENZE - FACCIATA DELLA CATTEDRALE cartolina firenze francobollo anni-trenta nove-cartoline Cartolina della facciata del Duomo La facciata del Duomo"
   }
  ],
  "oggetti": [
