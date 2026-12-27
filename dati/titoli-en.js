@@ -1437,6 +1437,253 @@ const VOCI = {
    "cerca": "24 maggio 1929 Fotografia amatoriale, con una scritta a mano sul retro Carta fotografica IL DUCE PARLA AI GOLIARDI ALLO STADIO. ROMA, MAGGIO 1929.VII fascismo fotografia roma anni-venti storia-vera Mussolini allo Stadio, «Libro e moschetto» Mussolini allo Stadio"
   },
   {
+   "id": "mussolini-rivista-a-cavallo",
+   "titolo": "Mussolini on horseback, during a review",
+   "breve": "Mussolini on horseback",
+   "anno": "1922-1943",
+   "testo": "Motionless on a white horse, wearing a fez, as the flag passes before him.",
+   "immagine": "img/oggetti/foto-mussolini-a-cavallo-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/foto-mussolini-a-cavallo-ritaglio.webp",
+   "formaRitaglio": 1.562,
+   "azione": "Read the entry",
+   "link": "schede/mussolini-rivista-a-cavallo.html",
+   "tag": [
+    "mussolini",
+    "fascism",
+    "military",
+    "photography"
+   ],
+   "cerca": "Ventennio, forse anni Trenta Fotografia, in due copie Carta fotografica, una copia con il bordo frastagliato Nessuna, neanche sul retro fascismo militare fotografia Mussolini a cavallo, durante una rivista Mussolini a cavallo"
+  },
+  {
+   "id": "il-contabile-della-todt",
+   "titolo": "A. R., the bookkeeper of the Todt",
+   "breve": "The bookkeeper of the Todt",
+   "anno": "1944",
+   "testo": "The story of A. R., aged seventeen, pieced together from his papers: pass, exemption, journeys, meals.",
+   "immagine": "img/oggetti/tessera-todt-1944-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/tessera-todt-1944-ritaglio.webp",
+   "formaRitaglio": 1.394,
+   "azione": "Read the entry",
+   "link": "schede/il-contabile-della-todt.html",
+   "tag": [
+    "true-story",
+    "todt",
+    "second-world-war",
+    "military",
+    "fascism",
+    "verona"
+   ],
+   "cerca": "1944 Ricostruzione storica da sei documenti della stessa persona Carta e cartoncino, timbri viola A. R. sono le sue iniziali. Il nome intero lo teniamo per noi storia-vera seconda-guerra militare fascismo A. R., il contabile della Todt Il contabile della Todt"
+  },
+  {
+   "id": "tessera-organizzazione-todt-1944",
+   "titolo": "Organisation Todt pass no. 3704",
+   "breve": "Todt pass no. 3704",
+   "anno": "1944",
+   "testo": "Fifty-two boxes, one for each week. The stamps stop at the end of September 1944.",
+   "immagine": "img/oggetti/tessera-todt-1944-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/tessera-todt-1944-ritaglio.webp",
+   "formaRitaglio": 1.394,
+   "azione": "Read the entry",
+   "link": "schede/tessera-organizzazione-todt-1944.html",
+   "tag": [
+    "todt",
+    "second-world-war",
+    "military",
+    "document"
+   ],
+   "cerca": "1944 Tessera di riconoscimento di un lavoratore italiano, con un supplemento rosso Cartoncino verde e cartoncino rosso O.T. EINSATZGRUPPE ITALIEN. OT. SONDEREINHEIT TEETZEN. ARBEITERAUSWEIS NR. 3704. ZUSATZKARTE, SUPPLEMENTO seconda-guerra militare documento Tessera dell’Organizzazione Todt n. 3704 Tessera Todt n. 3704"
+  },
+  {
+   "id": "esonero-militare-todt-1944",
+   "titolo": "Certificate of exemption from military service, 1944",
+   "breve": "Esonero, 1944",
+   "anno": "17 May 1944",
+   "testo": "Three stamps, two German and one of the Italian Social Republic, to avoid being a soldier.",
+   "immagine": "img/oggetti/esonero-todt-1944-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/esonero-todt-1944-ritaglio.webp",
+   "formaRitaglio": 1.465,
+   "azione": "Read the entry",
+   "link": "schede/esonero-militare-todt-1944.html",
+   "tag": [
+    "todt",
+    "second-world-war",
+    "military",
+    "document",
+    "verona"
+   ],
+   "cerca": "17 maggio 1944 Sicherstellungskarte: esonero dal servizio militare per un lavoratore della Todt Cartoncino rosa, timbri viola e verdi CERTIFICATO DI ESONERO DA OBBLIGHI MILITARI (SICHERSTELLUNGSKARTE). OT. EINSATZGRUPPE ITALIEN. EISENBAHNEINSATZ TEETZEN seconda-guerra militare documento Certificato di esonero da obblighi militari, 1944"
+  },
+  {
+   "id": "lasciapassare-organizzazione-todt-1944",
+   "titolo": "Two Todt travel permits, one left blank",
+   "breve": "Two Todt travel permits",
+   "anno": "25 August 1944",
+   "testo": "One filled in, one empty but already stamped. All it needed was a name.",
+   "immagine": "img/oggetti/lasciapassare-todt-1944-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/lasciapassare-todt-1944-ritaglio.webp",
+   "formaRitaglio": 1.409,
+   "azione": "Read the entry",
+   "link": "schede/lasciapassare-organizzazione-todt-1944.html",
+   "tag": [
+    "todt",
+    "second-world-war",
+    "military",
+    "document",
+    "verona"
+   ],
+   "cerca": "25 agosto 1944 Due moduli Sonderausweis, uno compilato e uno vuoto Carta battuta a macchina, timbro viola SONDERAUSWEIS seconda-guerra militare documento Due lasciapassare della Todt, uno in bianco Due lasciapassare Todt"
+  },
+  {
+   "id": "porto-d-armi-organizzazione-todt",
+   "titolo": "Gun permit of the Organisation Todt",
+   "breve": "Todt gun permit",
+   "anno": "1944",
+   "testo": "Permission to carry a Beretta, given to the boy who kept the accounts.",
+   "immagine": "img/oggetti/porto-armi-todt-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/porto-armi-todt-ritaglio.webp",
+   "formaRitaglio": 1.224,
+   "azione": "Read the entry",
+   "link": "schede/porto-d-armi-organizzazione-todt.html",
+   "tag": [
+    "todt",
+    "second-world-war",
+    "military",
+    "document"
+   ],
+   "cerca": "1944 Waffenschein: permesso di portare una Beretta 7,65 Carta battuta a macchina WAFFENSCHEIN seconda-guerra militare documento Porto d’armi dell’Organizzazione Todt Porto d’armi Todt"
+  },
+  {
+   "id": "carta-dei-pasti-organizzazione-todt",
+   "titolo": "Meal card no. 69",
+   "breve": "Meal card",
+   "anno": "1944",
+   "testo": "Breakfast, lunch and dinner, marked in pencil for sixteen days.",
+   "immagine": "img/oggetti/carta-pasti-todt-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/carta-pasti-todt-ritaglio.webp",
+   "formaRitaglio": 1.221,
+   "azione": "Read the entry",
+   "link": "schede/carta-dei-pasti-organizzazione-todt.html",
+   "tag": [
+    "todt",
+    "second-world-war",
+    "military",
+    "document"
+   ],
+   "cerca": "1944, probabile Essenkarte: carta dei pasti di un lavoratore della Todt Cartoncino stampato, segni a matita ESSENKARTE N. 69 seconda-guerra militare documento Carta dei pasti n. 69 Carta dei pasti"
+  },
+  {
+   "id": "un-ufficiale-in-etiopia-1936",
+   "titolo": "B. V., an officer in Ethiopia",
+   "breve": "An officer in Ethiopia",
+   "anno": "1936",
+   "testo": "The story of B. V., pieced together from two medals for valour, two crosses, the photographs and the Gazzetta Ufficiale.",
+   "immagine": "img/oggetti/foto-africa-coloniale-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/foto-africa-coloniale-ritaglio.webp",
+   "formaRitaglio": 1.6,
+   "azione": "Read the entry",
+   "link": "schede/un-ufficiale-in-etiopia-1936.html",
+   "tag": [
+    "true-story",
+    "ethiopia",
+    "africa",
+    "military",
+    "for-valour",
+    "fascism"
+   ],
+   "cerca": "1936 Ricostruzione storica da due medaglie, due croci e quattro fotografie dello stesso ritrovamento Bronzo e carta fotografica B. V. sono le sue iniziali. Il nome intero lo teniamo per noi storia-vera etiopia militare al-valore fascismo B. V., un ufficiale in Etiopia Un ufficiale in Etiopia"
+  },
+  {
+   "id": "fotografia-ufficiali-medici-e-bersaglieri",
+   "titolo": "Medical officers and Bersaglieri",
+   "breve": "Doctors and Bersaglieri",
+   "anno": "1930s-1940s",
+   "testo": "Officers with a cross on their helmets and Bersaglieri with their plumes, around a map.",
+   "immagine": "img/oggetti/foto-ufficiali-medici-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/foto-ufficiali-medici-ritaglio.webp",
+   "formaRitaglio": 1.323,
+   "azione": "Read the entry",
+   "link": "schede/fotografia-ufficiali-medici-e-bersaglieri.html",
+   "tag": [
+    "photography",
+    "military",
+    "second-world-war",
+    "bersaglieri"
+   ],
+   "cerca": "Anni Trenta o primi anni Quaranta Fotografia di un gruppo di militari italiani Carta fotografica con bordo frastagliato Nessuna fotografia militare seconda-guerra Ufficiali medici e bersaglieri Medici e bersaglieri"
+  },
+  {
+   "id": "cartolina-posta-militare-giugno-1916",
+   "titolo": "Postcard from the front, June 1916",
+   "breve": "Dal fronte, 1916",
+   "anno": "1916",
+   "testo": "A painted meadow, “fond greetings” and the stamp of the 160th Infantry: 18 June 1916.",
+   "immagine": "img/oggetti/cartolina-militare-1916-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/cartolina-militare-1916-ritaglio.webp",
+   "formaRitaglio": 1.63,
+   "azione": "Read the entry",
+   "link": "schede/cartolina-posta-militare-giugno-1916.html",
+   "altro": "img/oggetti/cartolina-militare-1916-retro.webp",
+   "ritaglioAltro": "img/oggetti/cartolina-militare-1916-ritaglio-retro.webp",
+   "tag": [
+    "great-war",
+    "military",
+    "postcard",
+    "true-story"
+   ],
+   "cerca": "18 giugno 1916 Cartolina illustrata spedita con la posta militare Cartoncino stampato a colori POSTA MILITARE 8ª DIVISIONE 19.6.16. I BATT.NE DEL 160 REGGIMENTO FANTERIA (M.M.). R. BORGOGNONI, PINX. F. & C. M. 1019 grande-guerra militare cartolina storia-vera Cartolina dal fronte, giugno 1916"
+  },
+  {
+   "id": "fotografia-parata-di-ragazzi-in-divisa",
+   "titolo": "Boys in uniform, lined up in the amphitheatre",
+   "breve": "Boys on parade",
+   "anno": "1930s",
+   "testo": "A platoon of boys in shorts with rifles, perhaps in the Arena of Verona.",
+   "immagine": "img/oggetti/foto-parata-ragazzi-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/foto-parata-ragazzi-ritaglio.webp",
+   "formaRitaglio": 1.52,
+   "azione": "Read the entry",
+   "link": "schede/fotografia-parata-di-ragazzi-in-divisa.html",
+   "tag": [
+    "fascism",
+    "photography",
+    "verona"
+   ],
+   "cerca": "Anni Trenta, forse primi anni Quaranta Fotografia di una parata, stampata su carta da cartolina Carta fotografica Agfa Sul retro due parole a matita rossa, che teniamo coperte: potrebbero essere un nome fascismo fotografia Ragazzi in divisa, in fila nell’anfiteatro Ragazzi in parata"
+  },
+  {
+   "id": "fotografie-africa-coloniale",
+   "titolo": "An Italian officer and his askari",
+   "breve": "Officer and askari",
+   "anno": "1930s",
+   "testo": "An officer in white among the African soldiers of the Italian colonies. Three photographs from an album.",
+   "immagine": "img/oggetti/foto-africa-coloniale-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/foto-africa-coloniale-ritaglio.webp",
+   "formaRitaglio": 1.6,
+   "azione": "Read the entry",
+   "link": "schede/fotografie-africa-coloniale.html",
+   "tag": [
+    "fascism",
+    "military",
+    "photography",
+    "africa"
+   ],
+   "cerca": "Probabilmente intorno al 1936 Tre fotografie amatoriali Carta fotografica Nessuna visibile: sono ancora in un album fascismo militare fotografia Un ufficiale italiano e i suoi àscari Ufficiale e àscari"
+  },
+  {
    "id": "carte-di-un-soldato-di-sadowa",
    "titolo": "The papers of a soldier of Sadowa",
    "breve": "A soldier of Sadowa",
@@ -1515,6 +1762,7 @@ const VOCI = {
    "altro": "img/oggetti/ordine-di-marcia-1944-retro.webp",
    "ritaglioAltro": "img/oggetti/ordine-di-marcia-1944-ritaglio-retro.webp",
    "tag": [
+    "todt",
     "second-world-war",
     "military",
     "true-story"
@@ -2039,6 +2287,95 @@ const VOCI = {
     "fascism"
    ],
    "cerca": "29 giugno 1941 Cartolina viaggiata, da Firenze a Vicenza Cartoncino con bordo dentellato CERTOSA (FIRENZE), PANORAMA DEL CONVENTO. EDIZ. Z.B.F. Timbro: VISITATE L’ITALIA cartolina firenze francobollo seconda-guerra fascismo Cartolina della Certosa di Firenze Certosa di Firenze"
+  },
+  {
+   "id": "cartolina-verona-ponte-scaligero",
+   "titolo": "Verona, Ponte Scaligero",
+   "breve": "Ponte Scaligero",
+   "anno": "1930s?",
+   "testo": "The Castelvecchio bridge in Verona, blown up on 24 April 1945 and then rebuilt as it was.",
+   "immagine": "img/oggetti/cartolina-ponte-scaligero-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/cartolina-ponte-scaligero-ritaglio.webp",
+   "formaRitaglio": 1.538,
+   "azione": "Read the entry",
+   "link": "schede/cartolina-verona-ponte-scaligero.html",
+   "altro": "img/oggetti/cartolina-ponte-scaligero-retro.webp",
+   "ritaglioAltro": "img/oggetti/cartolina-ponte-scaligero-ritaglio-retro.webp",
+   "tag": [
+    "postcard",
+    "verona",
+    "second-world-war"
+   ],
+   "cerca": "Forse anni Trenta Cartolina illustrata, mai spedita Cartoncino stampato in blu VERONA - PONTE SCALIGERO. DITTA P. MARZARI, SCHIO cartolina seconda-guerra"
+  },
+  {
+   "id": "cartolina-roma-stadio-olimpico-1960",
+   "titolo": "Rome, Stadio Olimpico, 1960",
+   "breve": "Stadio Olimpico, 1960",
+   "anno": "1960",
+   "testo": "Rome’s stadium in the year of the Olympics, mistakenly called “Olimpionico”.",
+   "immagine": "img/oggetti/cartolina-stadio-olimpico-1960-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/cartolina-stadio-olimpico-1960-ritaglio.webp",
+   "formaRitaglio": 1.387,
+   "azione": "Read the entry",
+   "link": "schede/cartolina-roma-stadio-olimpico-1960.html",
+   "altro": "img/oggetti/cartolina-stadio-olimpico-1960-retro.webp",
+   "ritaglioAltro": "img/oggetti/cartolina-stadio-olimpico-1960-ritaglio-retro.webp",
+   "tag": [
+    "postcard",
+    "stamp",
+    "rome",
+    "football",
+    "1960s"
+   ],
+   "cerca": "1960 Cartolina viaggiata, a colori Cartoncino fotografico ROMA. STADIO OLIMPIONICO. STADIOM OLYMPIQUE. OLYMPIC STADIUM. OLYMPISCHER STADIUM cartolina francobollo roma calcio anni-sessanta Roma, Stadio Olimpico, 1960"
+  },
+  {
+   "id": "cartoline-barcellona-sagrada-familia",
+   "titolo": "Four postcards of the Sagrada Família",
+   "breve": "Sagrada Família",
+   "anno": "1960s-1984",
+   "testo": "Four bell towers, then eight. And a postcard that chased two tourists from one hotel to another.",
+   "immagine": "img/oggetti/cartoline-sagrada-familia-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/cartoline-sagrada-familia-ritaglio.webp",
+   "formaRitaglio": 1.529,
+   "azione": "Read the entry",
+   "link": "schede/cartoline-barcellona-sagrada-familia.html",
+   "altro": "img/oggetti/cartoline-sagrada-familia-retro.webp",
+   "ritaglioAltro": "img/oggetti/cartoline-sagrada-familia-ritaglio-retro.webp",
+   "tag": [
+    "postcard",
+    "stamp",
+    "barcelona",
+    "1960s",
+    "1970s",
+    "1980s"
+   ],
+   "cerca": "Dagli anni Sessanta al 1984 Quattro cartoline di Barcellona, due scritte in francese Cartoncino fotografico BARCELONA, VISTA AÉREA DE LA SAGRADA FAMILIA. REEXPEDIDA POR: HOTEL ESPLÉNDIDO, PUERTO DE SÓLLER, MALLORCA cartolina francobollo barcellona anni-sessanta anni-settanta anni-ottanta Quattro cartoline della Sagrada Família"
+  },
+  {
+   "id": "cartolina-berlino-europa-center",
+   "titolo": "West Berlin, the ruin and the tower block",
+   "breve": "West Berlin",
+   "anno": "After 1965",
+   "testo": "The bombed tower, the Mercedes star and the neon lights: West Berlin in the years of the Wall.",
+   "immagine": "img/oggetti/cartolina-berlino-europa-center-fronte.webp",
+   "forma": 0.75,
+   "ritaglio": "img/oggetti/cartolina-berlino-europa-center-ritaglio.webp",
+   "formaRitaglio": 1.361,
+   "azione": "Read the entry",
+   "link": "schede/cartolina-berlino-europa-center.html",
+   "altro": "img/oggetti/cartolina-berlino-europa-center-retro.webp",
+   "ritaglioAltro": "img/oggetti/cartolina-berlino-europa-center-ritaglio-retro.webp",
+   "tag": [
+    "postcard",
+    "berlin",
+    "1960s"
+   ],
+   "cerca": "Dopo il 1965 Cartolina a colori, mai spedita Cartoncino fotografico BERLIN. EUROPA CENTER UND KAISER-WILHELM-GEDÄCHTNISKIRCHE. B 1/8256 cartolina berlino anni-sessanta Berlino Ovest, la rovina e il grattacielo Berlino Ovest"
   },
   {
    "id": "cartolina-firenze-santa-maria-novella-1932",
